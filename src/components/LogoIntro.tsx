@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import conferenceLogo from "@/assets/conference-logo.png";
+import conferenceLogo from "@/assets/conference-logo.jpg";
 import dmceLogo from "@/assets/website-dmce.png";
 import csiLogo from "@/assets/csi-logo.png";
 import { cn } from "@/lib/utils";
@@ -90,16 +90,18 @@ export const LogoIntro = ({ onComplete }: LogoIntroProps) => {
           {/* GTC Logo Section */}
           <div className="flex flex-col items-center group">
             <div className="relative mb-6">
-              <div className="absolute inset-0 bg-primary/10 rounded-full blur-xl group-hover:bg-primary/20 transition-colors duration-500" />
-              <img
-                src={conferenceLogo}
-                alt="GTC Logo"
-                className="w-28 h-28 md:w-40 md:h-40 object-contain relative z-10 drop-shadow-[0_0_20px_rgba(255,215,0,0.2)] transition-transform duration-700 group-hover:scale-105"
-              />
+              <div className="absolute inset-0 bg-primary/10 rounded-2xl blur-xl group-hover:bg-primary/20 transition-colors duration-500" />
+              <div className="relative z-10 bg-white rounded-2xl p-3 md:p-4 shadow-[0_0_20px_rgba(255,215,0,0.2)] transition-transform duration-700 group-hover:scale-105">
+                <img
+                  src={conferenceLogo}
+                  alt="DMCE-GTC 2027 Logo"
+                  className="w-52 sm:w-64 md:w-72 h-auto object-contain"
+                />
+              </div>
             </div>
             <div className="text-center">
               <h2 className="text-xl md:text-2xl font-black text-[#FFD700] uppercase tracking-tighter mb-1 font-heading">
-                DMCE-GTC 2026
+                DMCE-GTC 2027
               </h2>
               <p className="text-[10px] md:text-xs text-white/40 font-bold uppercase tracking-[0.2em]">
                 Global Tech Convergence

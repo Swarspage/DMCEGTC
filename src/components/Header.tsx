@@ -4,7 +4,7 @@ import { Menu, X, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger, SheetTitle } from "@/components/ui/sheet";
 import { cn } from "@/lib/utils";
-import conferenceLogo from "@/assets/conference-logo.png";
+import conferenceLogo from "@/assets/conference-logo.jpg";
 import dmceLogo from "@/assets/website-dmce.png";
 import csiLogo from "@/assets/csi-logo.png";
 
@@ -48,7 +48,7 @@ export const Header = () => {
         {/* Left side - Conference branding */}
         <Link to="/" className="flex items-center gap-2 group">
           <div className="relative ">
-            <img src={conferenceLogo} alt="Logo" className="h-16 md:h-28 lg:h-32 w-auto mx-auto" />
+            <img src={conferenceLogo} alt="DMCE-GTC 2027 Logo" className="h-11 sm:h-14 md:h-16 lg:h-20 w-auto max-w-[190px] sm:max-w-[230px] md:max-w-[260px] object-contain mx-auto" />
             {/* <div className="absolute -inset-2 bg-primary/10 rounded-full blur-xl opacity-0 group-hover:opacity-100 transition-opacity" /> */}
           </div>
         </Link>
@@ -100,7 +100,7 @@ export const Header = () => {
               <SheetTitle className="sr-only">Navigation Menu</SheetTitle>
               <div className="flex flex-col h-full bg-white">
                 <div className="p-6 border-b">
-                  <img src={conferenceLogo} alt="Logo" className="h-12 w-auto mb-4" />
+                  <img src={conferenceLogo} alt="DMCE-GTC 2027 Logo" className="h-12 w-auto max-w-full object-contain mb-4" />
                 </div>
                 <nav className="flex-1 overflow-y-auto p-4">
                   <div className="flex flex-col gap-2">

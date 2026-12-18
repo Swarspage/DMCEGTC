@@ -38,12 +38,12 @@ import posterImg from "@/assets/Poster.png";
 import dmceLogo from "@/assets/website-dmce.png";
 
 const Index = () => {
-  const conferenceDate = new Date("2026-04-28T09:00:00");
+  const conferenceDate = new Date("2027-04-28T09:00:00");
 
   const quickDates = [
-    { label: "Paper Submission Starts", date: "1st Feb 2026" },
-    { label: "Final Submission Deadline", date: "27th March 2026" },
-    { label: "Notification of Acceptance", date: "9th April 2026" },
+    { label: "Paper Submission Starts", date: "1st Feb 2027" },
+    { label: "Final Submission Deadline", date: "27th March 2027" },
+    { label: "Notification of Acceptance", date: "9th April 2027" },
   ];
 
   const highlights = [
@@ -84,7 +84,7 @@ const Index = () => {
               <div className="inline-flex items-center gap-4 glass-dark rounded-full px-5 py-2.5 mb-10 shadow-xl border-white/20">
                 <div className="flex items-center gap-2 text-white">
                   <Calendar size={16} className="text-[#FFD700]" />
-                  <span className="text-[12px] font-black uppercase tracking-widest">28-29 April 2026</span>
+                  <span className="text-[12px] font-black uppercase tracking-widest">28-29 April 2027</span>
                 </div>
                 <div className="w-px h-4 bg-white/20" />
                 <div className="flex items-center gap-2 text-white">
@@ -102,14 +102,14 @@ const Index = () => {
 
             <Reveal delay={300}>
               <p className="text-lg sm:text-xl md:text-2xl mb-8 text-white/90 font-medium tracking-tight">
-                International Conference on Computing and IT Advancements 2026
+                International Conference on Computing and IT Advancements 2027
               </p>
             </Reveal>
 
             <Reveal delay={400}>
               <div className="flex flex-col items-center justify-center gap-6 mb-12 text-center">
                 <div className="px-6 py-2 bg-white/5 rounded-2xl backdrop-blur-md border border-white/10 shadow-2xl">
-                  <p className="text-xs sm:text-sm font-black text-[#FFD700] uppercase tracking-[0.3em] mb-0.5">DMCE-GTC 2026</p>
+                  <p className="text-xs sm:text-sm font-black text-[#FFD700] uppercase tracking-[0.3em] mb-0.5">DMCE-GTC 2027</p>
                 </div>
                 <div className="flex flex-col items-center gap-4 mt-1">
                   <div className="flex items-center gap-3 opacity-30">
@@ -199,7 +199,7 @@ const Index = () => {
                 </h2>
                 <p className="text-slate-500 text-sm md:text-base font-medium leading-relaxed max-w-lg">
                   Established in 1988, <span className="font-bold text-navy">Datta Meghe College of Engineering</span> has been a pioneer in technical education for over three decades.
-                  DMCE-GTC 2026 continues this tradition by converging global thinkers on a single platform.
+                  DMCE-GTC 2027 continues this tradition by converging global thinkers on a single platform.
                 </p>
               </div>
 
@@ -384,7 +384,7 @@ const Index = () => {
             Paper Proceedings
           </h3>
           <p className="text-[9px] font-black text-white/40 uppercase tracking-widest">
-            GTC 2026 Compilation
+            GTC 2027 Compilation
           </p>
         </div>
       </div>
@@ -449,7 +449,7 @@ const Index = () => {
               Publication & Recognition
             </h2>
             <p className="text-slate-500 text-sm max-w-xl mx-auto font-medium">
-              Your contribution at DMCE-GTC 2026 is coupled with prestigious publication channels and rewards.
+              Your contribution at DMCE-GTC 2027 is coupled with prestigious publication channels and rewards.
             </p>
           </Reveal>
 
@@ -536,7 +536,7 @@ const Index = () => {
                 <h2 className="text-2xl sm:text-3xl font-black text-navy uppercase tracking-tighter">
                   Conference Procedure
                 </h2>
-                <p className="text-slate-500 text-sm font-medium">Follow these streamlined steps to participate in DMCE-GTC 2026.</p>
+                <p className="text-slate-500 text-sm font-medium">Follow these streamlined steps to participate in DMCE-GTC 2027.</p>
               </Reveal>
 
               <div className="grid gap-0">
@@ -615,7 +615,7 @@ const Index = () => {
           </Reveal>
           <Reveal delay={200}>
             <p className="text-white/40 mb-12 max-w-lg mx-auto text-xs sm:text-sm font-medium leading-relaxed">
-              Join a global community of researchers and innovators at DMCE-GTC 2026. Submit your original research before the final deadline.
+              Join a global community of researchers and innovators at DMCE-GTC 2027. Submit your original research before the final deadline.
             </p>
           </Reveal>
           <Reveal delay={400}>

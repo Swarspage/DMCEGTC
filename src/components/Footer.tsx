@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { Mail, Phone, MapPin, Globe, ExternalLink, User } from "lucide-react";
 // import dmceLogo from "@/assets/website-dmce.png";
-import confLogo from "@/assets/conference-logo.png";
+import confLogo from "@/assets/conference-logo.jpg";
 
 export const Footer = () => {
   return (
@@ -17,16 +17,16 @@ export const Footer = () => {
           <div className="lg:col-span-5 space-y-8">
             <div className="flex items-center gap-4 group">
               <div className="relative">
-                <div className="absolute inset-0 bg-[#FFD700] rounded-full blur-md opacity-20 group-hover:opacity-40 transition-opacity" />
+                <div className="absolute inset-0 bg-[#FFD700] rounded-2xl blur-md opacity-20 group-hover:opacity-40 transition-opacity" />
                 <img
                   src={confLogo}
-                  alt="DMCE-GTC 2026"
-                  className="h-20 w-auto bg-white p-2 rounded-full relative z-10 "
+                  alt="DMCE-GTC 2027"
+                  className="h-16 sm:h-20 w-auto max-w-[220px] object-contain bg-white p-2 sm:p-2.5 rounded-2xl relative z-10"
                 />
               </div>
               <div>
                 <h3 className="font-heading text-xl font-extrabold text-[#FFD700] tracking-tight mb-0.5">
-                  DMCE-GTC 2026
+                  DMCE-GTC 2027
                 </h3>
                 <p className="text-[11px] uppercase tracking-[0.2em] font-bold text-white/50">
                   Academic Excellence
@@ -34,7 +34,7 @@ export const Footer = () => {
               </div>
             </div>
             <p className="text-[15px] text-white/70 leading-relaxed font-medium max-w-md">
-              DMCE-GTC 2026 is an international platform for researchers, academicians, industry professionals, and students to present innovative research, exchange knowledge, and discuss emerging technologies in Computing and IT Advancements, with a focus on interdisciplinary convergence and industry relevance. This conference is associated with Computer Society of India (CSI) student branch
+              DMCE-GTC 2027 is an international platform for researchers, academicians, industry professionals, and students to present innovative research, exchange knowledge, and discuss emerging technologies in Computing and IT Advancements, with a focus on interdisciplinary convergence and industry relevance. This conference is associated with Computer Society of India (CSI) student branch
             </p>
             <div className="flex gap-4">
               {/* Optional Social Icons could go here */}
@@ -121,7 +121,7 @@ export const Footer = () => {
         <div className="container flex flex-col md:flex-row justify-between items-center gap-6">
           <div className="flex flex-col md:flex-row items-center gap-2 md:gap-4">
             <p className="text-sm font-black uppercase tracking-wider">
-              Copyright © 2026 CSI CATT DMCE
+              Copyright © 2027 CSI CATT DMCE
             </p>
             <span className="hidden md:block w-px h-4 bg-[#0B0D17]/20" />
             <p className="text-sm font-bold opacity-80">All rights reserved</p>

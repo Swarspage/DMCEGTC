@@ -122,7 +122,7 @@ const GalleryPage = () => {
             </Reveal>
             <Reveal delay={300}>
               <p className="text-sm sm:text-base md:text-lg text-primary-foreground/90 font-medium max-w-xl mx-auto tracking-tight">
-                Capturing the key moments, presentations, and achievements of DMCE-GTC 2026.
+                Capturing the key moments, presentations, and achievements of DMCE-GTC 2027.
               </p>
             </Reveal>
           </div>
@@ -134,7 +134,7 @@ const GalleryPage = () => {
         <div className="container px-4">
           <Reveal>
             <SectionHeader
-              title="GTC 2026 Achievers"
+              title="GTC 2027 Achievers"
               subtitle="Honoring the Winners and Runner-Ups of Best Paper Awards"
             />
           </Reveal>

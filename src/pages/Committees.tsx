@@ -179,7 +179,7 @@ const Committees = () => {
               Conference Committees
             </h1>
             <p className="text-white/60 text-xs sm:text-sm md:text-base max-w-2xl mx-auto font-medium">
-              The esteemed leadership and expert panels guiding DMCE-GTC 2026.
+              The esteemed leadership and expert panels guiding DMCE-GTC 2027.
             </p>
           </div>
         </div>

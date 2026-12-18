@@ -45,10 +45,10 @@ const CallForPapers = () => {
               The Department of Computer Engineering at <span className="font-bold text-navy">Datta Meghe College of Engineering (DMCE)</span>, Airoli, Navi Mumbai, cordially invites research papers for:
             </p>
             <h2 className="font-heading text-lg sm:text-xl md:text-2xl font-black text-navy uppercase tracking-tighter max-w-2xl mx-auto leading-tight">
-              Global Tech Convergence: International Conference on Computing and IT Advancements 2026
+              Global Tech Convergence: International Conference on Computing and IT Advancements 2027
             </h2>
             <p className="text-secondary font-black text-sm sm:text-base mt-3 uppercase tracking-[0.2em]">
-              (DMCE-GTC 2026)
+              (DMCE-GTC 2027)
             </p>
           </div>
         </div>
@@ -180,7 +180,7 @@ const CallForPapers = () => {
               Submit Your Manuscript
             </h2>
             <p className="text-slate-500 text-sm sm:text-base max-w-xl mx-auto mb-10 relative z-10 font-medium">
-              Be a part of DMCE-GTC 2026. Every submission is treated with rigorous academic integrity and expert oversight.
+              Be a part of DMCE-GTC 2027. Every submission is treated with rigorous academic integrity and expert oversight.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center relative z-10">
               <Button

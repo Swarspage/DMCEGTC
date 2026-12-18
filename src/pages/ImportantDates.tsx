@@ -13,32 +13,32 @@ import {
 const schedule = [
   {
     event: "Online Paper Submission Starts",
-    date: "1st Feb 2026",
+    date: "1st Feb 2027",
     icon: FileText,
   },
   {
     event: "Last date of paper submission",
-    date: "27th March 2026",
+    date: "27th March 2027",
     icon: Clock,
   },
   {
     event: "Notification of Acceptance",
-    date: "9th April 2026",
+    date: "9th April 2027",
     icon: CheckCircle,
   },
   {
     event: "Author Registration and Camera Ready Paper Submission Starts",
-    date: "10th April 2026",
+    date: "10th April 2027",
     icon: BookOpen,
   },
   {
     event: "Last date of Author Registration and Submission of Camera Ready Paper",
-    date: "17th April 2026",
+    date: "17th April 2027",
     icon: CheckCircle,
   },
   {
-    event: "(DMCE-GTC 2026) Conference",
-    date: "28th - 29th April 2026",
+    event: "(DMCE-GTC 2027) Conference",
+    date: "28th - 29th April 2027",
     icon: Calendar,
     highlight: true
   },
@@ -55,7 +55,7 @@ const ImportantDates = () => {
               Dates & Guidelines
             </h1>
             <p className="text-white/60 text-xs sm:text-sm md:text-base max-w-2xl mx-auto font-medium">
-              Global Tech Convergence 2026: Reference for key deadlines and submission protocols.
+              Global Tech Convergence 2027: Reference for key deadlines and submission protocols.
             </p>
           </div>
         </div>

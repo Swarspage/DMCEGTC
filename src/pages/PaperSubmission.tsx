@@ -206,7 +206,7 @@ const PaperSubmission = () => {
                       <p className="text-muted-foreground text-sm">
                         You will receive notification of acceptance on{" "}
                         <span className="font-medium text-primary">
-                          9th April 2026
+                          9th April 2027
                         </span>
                         .
                       </p>
@@ -227,7 +227,7 @@ const PaperSubmission = () => {
                         Submit the final camera-ready version and complete
                         registration by{" "}
                         <span className="font-medium text-primary">
-                          17th April 2026
+                          17th April 2027
                         </span>
                         .
                       </p>

@@ -123,7 +123,7 @@ const Speakers = () => {
               Interested in Presenting?
             </h2>
             <p className="text-slate-500 text-sm sm:text-base max-w-2xl mx-auto font-medium leading-relaxed">
-              Become a part of the conversation. If you wish to present your research at DMCE-GTC 2026,
+              Become a part of the conversation. If you wish to present your research at DMCE-GTC 2027,
               please explore our submission guidelines and submit your manuscript today.
             </p>
             <div className="pt-4">

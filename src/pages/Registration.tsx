@@ -70,7 +70,7 @@ const Registration = () => {
               Registration
             </h1>
             <p className="text-white/60 text-sm sm:text-base md:text-lg max-w-xl mx-auto font-medium">
-              Join the technological convergence. Secure your seat at DMCE-GTC 2026.
+              Join the technological convergence. Secure your seat at DMCE-GTC 2027.
             </p>
           </Reveal>
         </div>
@@ -146,7 +146,7 @@ const Registration = () => {
                     {
                       step: "02",
                       title: "Peer Review & Acceptance",
-                      desc: "Your work will undergo a rigorous review. Final acceptance status will be shared by 9th April 2026."
+                      desc: "Your work will undergo a rigorous review. Final acceptance status will be shared by 9th April 2027."
                     },
                     {
                       step: "03",

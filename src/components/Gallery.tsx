@@ -24,7 +24,7 @@ const galleryItems: GalleryItem[] = [
   {
     id: 1,
     src: awardCeremonyImg,
-    title: "GTC 2026 Award Ceremony",
+    title: "GTC 2027 Award Ceremony",
     category: "Awards",
     description: "Winners and runner-ups receiving certificates and gold/silver medals from eminent guests on stage.",
     icon: Award,
@@ -59,7 +59,7 @@ const galleryItems: GalleryItem[] = [
     src: posterImg,
     title: "Official Conference Banner",
     category: "Event",
-    description: "Official promotional material outlining the agenda, tracks, and dates of DMCE-GTC 2026.",
+    description: "Official promotional material outlining the agenda, tracks, and dates of DMCE-GTC 2027.",
     icon: Calendar,
   },
 ];
@@ -178,7 +178,7 @@ export const Gallery = () => {
                         </div>
                         
                         <div className="mt-8 pt-4 border-t border-slate-100 text-[10px] font-bold text-slate-400 uppercase tracking-wider">
-                          DMCE-GTC 2026 • Official Gallery
+                          DMCE-GTC 2027 • Official Gallery
                         </div>
                       </div>
                     </div>

@@ -24,7 +24,7 @@ const About = () => {
           <div className="max-w-4xl mx-auto text-center">
             <Reveal delay={100}>
               <h1 className="font-heading text-2xl sm:text-3xl md:text-4xl font-extrabold mb-3 sm:mb-4">
-                About DMCE-GTC 2026
+                About DMCE-GTC 2027
               </h1>
             </Reveal>
             <Reveal delay={300}>
@@ -50,10 +50,10 @@ const About = () => {
               </h2>
               <div className="space-y-3 sm:space-y-4 text-slate-600 text-sm sm:text-base leading-relaxed">
                 <p>
-                  The Department of Computer Engineering at <span className="font-bold text-primary">Datta Meghe College of Engineering</span> is proud to organize the <span className="font-bold underline decoration-secondary/30 underline-offset-4">Global Tech Convergence: International Conference on Computing and IT Advancements 2026 (DMCE-GTC 2026)</span>.
+                  The Department of Computer Engineering at <span className="font-bold text-primary">Datta Meghe College of Engineering</span> is proud to organize the <span className="font-bold underline decoration-secondary/30 underline-offset-4">Global Tech Convergence: International Conference on Computing and IT Advancements 2027 (DMCE-GTC 2027)</span>.
                 </p>
                 <p>
-                  Scheduled for <span className="font-semibold text-navy">28th and 29th April 2026</span>, this conference serves as an international platform for researchers, academicians, and industry professionals to exchange knowledge and discuss emerging frontiers in technology.
+                  Scheduled for <span className="font-semibold text-navy">28th and 29th April 2027</span>, this conference serves as an international platform for researchers, academicians, and industry professionals to exchange knowledge and discuss emerging frontiers in technology.
                 </p>
                 <div className="flex items-center gap-3 p-3 sm:p-4 bg-secondary/5 border-l-4 border-secondary rounded-r-xl mt-4">
                   <Network className="text-secondary shrink-0 h-5 w-5" />

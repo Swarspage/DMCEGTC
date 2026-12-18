@@ -57,7 +57,7 @@ const Publication = () => {
                 </h2>
               </div>
               <p className="text-slate-500 text-sm sm:text-base max-w-md font-medium leading-relaxed">
-                To encourage high-quality research, DMCE-GTC 2026 will recognize exceptional contributions in each conference track.
+                To encourage high-quality research, DMCE-GTC 2027 will recognize exceptional contributions in each conference track.
               </p>
             </Reveal>
 
@@ -162,7 +162,7 @@ const Publication = () => {
                     <h4 className="text-[10px] sm:text-xs font-black text-[#FFD700]/60 uppercase tracking-widest mb-2">Standard Channel</h4>
                     <h3 className="text-xl sm:text-2xl font-black uppercase tracking-tight mb-4 leading-tight">Conference Proceedings</h3>
                     <p className="text-white/60 text-[13px] sm:text-sm font-medium leading-relaxed mb-8">
-                      Every paper accepted and presented at DMCE-GTC 2026 is guaranteed a spot in our official digital proceedings.
+                      Every paper accepted and presented at DMCE-GTC 2027 is guaranteed a spot in our official digital proceedings.
                     </p>
                     <div className="space-y-4 pt-6 border-t border-white/5">
                       <div className="flex gap-3">
@@ -238,7 +238,7 @@ const Publication = () => {
                   Official Certificates
                 </h2>
                 <p className="text-slate-500 text-sm sm:text-base font-medium leading-relaxed">
-                  Every author and co-author contributing to DMCE-GTC 2026 will receive an official E-Certificate of Participation.
+                  Every author and co-author contributing to DMCE-GTC 2027 will receive an official E-Certificate of Participation.
                 </p>
                 <div className="space-y-4 text-left max-w-xs mx-auto md:mx-0">
                   {[
@@ -268,7 +268,7 @@ const Publication = () => {
                           Paper Proceedings
                         </h3>
                         <p className="text-[9px] font-black text-white/40 uppercase tracking-widest">
-                          GTC 2026 Compilation
+                          GTC 2027 Compilation
                         </p>
                       </div>
                     </div>
