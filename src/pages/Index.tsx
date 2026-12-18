@@ -34,7 +34,7 @@ import { Dialog, DialogContent, DialogTrigger } from "@/components/ui/dialog";
 import { ConferenceTracks } from "@/components/ConferenceTracks";
 
 import heroBg from "@/assets/image.png";
-import posterImg from "@/assets/Poster.png";
+import posterImg from "@/assets/Poster.jpg";
 import dmceLogo from "@/assets/website-dmce.png";
 
 const Index = () => {
@@ -309,7 +309,7 @@ const Index = () => {
                         <img
                           src={posterImg}
                           alt="Conference Poster"
-                          className="w-full h-full object-cover object-top"
+                          className="w-full h-full object-contain"
                         />
                       </div>
 
@@ -348,8 +348,8 @@ const Index = () => {
                   {/* LOCAL PDF PREVIEW */}
                   <div className="relative h-64 max-h-64 w-full bg-black/40 rounded-xl overflow-hidden border border-white/5 shadow-inner">
                     <iframe
-                      src="https://drive.google.com/file/d/1RrMEavx0cfrFtDD5UnxZmjRpOCjY6r6h/preview"
-                      className="w-full h-full border-none"
+                      src={brochurePdf}
+                      className="w-full h-full border-none bg-white"
                       title="Conference Brochure"
                       loading="lazy"
                     />
@@ -357,12 +357,12 @@ const Index = () => {
 
                   <div className="grid grid-cols-2 gap-2 pt-2">
                     <Button asChild className="h-11 bg-[#FFD700] hover:bg-white text-navy font-black text-[10px] uppercase tracking-widest rounded-full shadow-lg shadow-[#FFD700]/10">
-                      <a href="https://drive.google.com/uc?export=download&id=1RrMEavx0cfrFtDD5UnxZmjRpOCjY6r6h">
+                      <a href={brochurePdf} download="DMCE-GTC-2027-Brochure.pdf">
                         <Download className="mr-2 h-4 w-4" /> Download
                       </a>
                     </Button>
                     <Button asChild variant="outline" className="h-11 border-white/20 bg-white/5 text-white hover:bg-white/10 text-[10px] font-black uppercase tracking-widest rounded-full">
-                      <a href="https://drive.google.com/file/d/1RrMEavx0cfrFtDD5UnxZmjRpOCjY6r6h/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+                      <a href={brochurePdf} target="_blank" rel="noopener noreferrer">
                         <ExternalLink className="mr-2 h-3 w-3" /> View PDF
                       </a>
                     </Button>

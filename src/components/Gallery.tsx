@@ -8,7 +8,7 @@ import awardCeremonyImg from "@/assets/gtc-1.jpg";
 import presentationImg from "@/assets/gtc-session.jpg";
 import discussionImg from "@/assets/gtc-com.jpg";
 import networkingImg from "@/assets/gtc-com1.jpg";
-import posterImg from "@/assets/Poster.png";
+import posterImg from "@/assets/Poster.jpg";
 
 interface GalleryItem {
   id: number;
