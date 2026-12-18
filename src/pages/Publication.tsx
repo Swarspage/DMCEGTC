@@ -61,76 +61,92 @@ const Publication = () => {
               </p>
             </Reveal>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-10">
-              {/* First Prize */}
-              <Reveal className="relative group w-full min-w-0" delay={200}>
-                <div className="absolute -inset-1 bg-gradient-to-r from-[#FFD700] to-amber-500 rounded-[2.5rem] blur opacity-20 group-hover:opacity-40 transition duration-700 hidden sm:block"></div>
-                <Card className="relative border-slate-100 shadow-xl rounded-[2rem] sm:rounded-[2.5rem] overflow-hidden bg-white mx-0">
-                  <div className="bg-gradient-to-br from-amber-50 to-white p-6 sm:p-10 border-b border-amber-100/50">
-                    <div className="flex justify-between items-start mb-6">
-                      <div className="w-12 h-12 sm:w-16 sm:h-16 bg-white rounded-2xl shadow-md flex items-center justify-center border border-amber-200">
-                        <Trophy className="text-amber-500" size={28} />
-                      </div>
-                      <span className="text-[9px] sm:text-[10px] font-black uppercase tracking-[0.2em] text-amber-600 bg-amber-100/50 px-3 py-1 rounded-full">Primary Award</span>
-                    </div>
-                    <h3 className="text-xl sm:text-2xl font-black text-navy mb-1 uppercase tracking-tight">First Best Paper</h3>
-                  </div>
-                  <CardContent className="p-6 sm:p-10 space-y-6">
-                    <div className="flex items-baseline gap-2">
-                      <span className="text-2xl sm:text-4xl font-black text-navy">₹4,000</span>
-                      <span className="text-[10px] sm:text-xs font-bold text-slate-400 uppercase tracking-widest">Cash Reward</span>
-                    </div>
-                    <div className="space-y-4">
-                      {[
-                        "Gold Medal for First Best Paper",
-                        "Prestigious Excellence Certificate",
-                        "Recommendation for Premium Journal",
-                        "Featured Showcase on Website"
-                      ].map((item, i) => (
-                        <div key={i} className="flex gap-3 items-start">
-                          <CheckCircle2 className="text-amber-500 shrink-0 mt-0.5" size={16} />
-                          <span className="text-xs sm:text-base text-slate-600 font-semibold leading-tight">{item}</span>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              {[
+                {
+                  title: "First Best Paper",
+                  badge: "Primary Award",
+                  amount: "₹4,000",
+                  medalText: "Gold Medal for First Best Paper",
+                  icon: Trophy,
+                  delay: 200,
+                  glowClass: "from-[#FFD700] to-amber-500 opacity-20 group-hover:opacity-40",
+                  headerClass: "from-amber-50 to-white border-amber-100/50",
+                  iconBoxClass: "border-amber-200",
+                  iconClass: "text-amber-500",
+                  badgeClass: "text-amber-600 bg-amber-100/50",
+                  checkClass: "text-amber-500",
+                },
+                {
+                  title: "Second Best Paper",
+                  badge: "Secondary Award",
+                  amount: "₹3,000",
+                  medalText: "Silver Medal for Second Best Paper",
+                  icon: Medal,
+                  delay: 300,
+                  glowClass: "from-slate-200 to-slate-400 opacity-10 group-hover:opacity-30",
+                  headerClass: "from-slate-50 to-white border-slate-100",
+                  iconBoxClass: "border-slate-200",
+                  iconClass: "text-slate-400",
+                  badgeClass: "text-slate-500 bg-slate-100",
+                  checkClass: "text-slate-400",
+                },
+                {
+                  title: "Third Best Paper",
+                  badge: "Tertiary Award",
+                  amount: "₹2,000",
+                  medalText: "Bronze Medal for Third Best Paper",
+                  icon: Award,
+                  delay: 400,
+                  glowClass: "from-orange-300 to-amber-700 opacity-15 group-hover:opacity-35",
+                  headerClass: "from-orange-50/60 to-white border-orange-100/70",
+                  iconBoxClass: "border-orange-200",
+                  iconClass: "text-amber-700",
+                  badgeClass: "text-amber-700 bg-orange-100/70",
+                  checkClass: "text-amber-700",
+                },
+              ].map((award) => {
+                const AwardIcon = award.icon;
+                return (
+                  <Reveal key={award.title} className="relative group w-full min-w-0 h-full" delay={award.delay}>
+                    <div className={`absolute -inset-1 bg-gradient-to-r ${award.glowClass} rounded-[2.5rem] blur transition duration-700 hidden sm:block`} />
+                    <Card className="relative border-slate-100 shadow-xl rounded-[2rem] sm:rounded-[2.5rem] overflow-hidden bg-white mx-0 h-full">
+                      <div className={`bg-gradient-to-br ${award.headerClass} p-6 sm:p-8 border-b`}>
+                        <div className="flex justify-between items-start mb-6">
+                          <div className={`w-12 h-12 sm:w-14 sm:h-14 bg-white rounded-2xl shadow-md flex items-center justify-center border ${award.iconBoxClass}`}>
+                            <AwardIcon className={award.iconClass} size={26} />
+                          </div>
+                          <span className={`text-[9px] sm:text-[10px] font-black uppercase tracking-[0.2em] px-3 py-1 rounded-full ${award.badgeClass}`}>
+                            {award.badge}
+                          </span>
                         </div>
-                      ))}
-                    </div>
-                  </CardContent>
-                </Card>
-              </Reveal>
-
-              {/* Second Prize */}
-              <Reveal className="relative group w-full min-w-0" delay={400}>
-                <div className="absolute -inset-1 bg-gradient-to-r from-slate-200 to-slate-400 rounded-[2.5rem] blur opacity-10 group-hover:opacity-30 transition duration-700 hidden sm:block"></div>
-                <Card className="relative border-slate-100 shadow-xl rounded-[2rem] sm:rounded-[2.5rem] overflow-hidden bg-white mx-0">
-                  <div className="bg-gradient-to-br from-slate-50 to-white p-6 sm:p-10 border-b border-slate-100">
-                    <div className="flex justify-between items-start mb-6">
-                      <div className="w-12 h-12 sm:w-16 sm:h-16 bg-white rounded-2xl shadow-md flex items-center justify-center border border-slate-200">
-                        <Medal className="text-slate-400" size={28} />
+                        <h3 className="text-xl sm:text-2xl font-black text-navy mb-1 uppercase tracking-tight">
+                          {award.title}
+                        </h3>
                       </div>
-                      <span className="text-[9px] sm:text-[10px] font-black uppercase tracking-[0.2em] text-slate-500 bg-slate-100 px-3 py-1 rounded-full">Secondary Award</span>
-                    </div>
-                    <h3 className="text-xl sm:text-2xl font-black text-navy mb-1 uppercase tracking-tight">Second Best Paper</h3>
-                  </div>
-                  <CardContent className="p-6 sm:p-10 space-y-6">
-                    <div className="flex items-baseline gap-2">
-                      <span className="text-2xl sm:text-4xl font-black text-navy">₹2,000</span>
-                      <span className="text-[10px] sm:text-xs font-bold text-slate-400 uppercase tracking-widest">Cash Reward</span>
-                    </div>
-                    <div className="space-y-4">
-                      {[
-                        "Silver Medal for Second Best Paper",
-                        "Prestigious Excellence Certificate",
-                        "Recommendation for Premium Journal",
-                        "Featured Showcase on Website"
-                      ].map((item, i) => (
-                        <div key={i} className="flex gap-3 items-start">
-                          <CheckCircle2 className="text-slate-400 shrink-0 mt-0.5" size={16} />
-                          <span className="text-xs sm:text-base text-slate-600 font-semibold leading-tight">{item}</span>
+                      <CardContent className="p-6 sm:p-8 space-y-6">
+                        <div className="flex items-baseline gap-2">
+                          <span className="text-2xl sm:text-4xl font-black text-navy">{award.amount}</span>
+                          <span className="text-[10px] sm:text-xs font-bold text-slate-400 uppercase tracking-widest">Cash Reward</span>
                         </div>
-                      ))}
-                    </div>
-                  </CardContent>
-                </Card>
-              </Reveal>
+                        <div className="space-y-4">
+                          {[
+                            award.medalText,
+                            "Prestigious Excellence Certificate",
+                            "Recommendation for Premium Journal",
+                            "Featured Showcase on Website",
+                          ].map((item, i) => (
+                            <div key={i} className="flex gap-3 items-start">
+                              <CheckCircle2 className={`${award.checkClass} shrink-0 mt-0.5`} size={16} />
+                              <span className="text-xs sm:text-base text-slate-600 font-semibold leading-tight">{item}</span>
+                            </div>
+                          ))}
+                        </div>
+                      </CardContent>
+                    </Card>
+                  </Reveal>
+                );
+              })}
             </div>
           </div>
         </div>
