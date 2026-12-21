@@ -9,20 +9,6 @@ const committees = [
     icon: ShieldCheck,
     members: [
       {
-        name: "Hon'ble Dr. Subir Kumar Banerjee",
-        role: "Founder President & Trustee, NYSS, Airoli",
-      },
-      {
-        name: "Hon'ble Mrs. Suvra Banerjee",
-        role: "Former President & Trustee, NYSS, Airoli",
-      },
-    ],
-  },
-  {
-    title: "Patrons",
-    icon: Users,
-    members: [
-      {
         name: "Hon'ble Mrs. Gauri Bhattacharya",
         role: "President, NYSS, Airoli",
       },
@@ -34,14 +20,21 @@ const committees = [
         name: "Hon'ble Dr. Rituparna Banerjee",
         role: "Secretary, NYSS, Airoli",
       },
-      { name: "Dr. A. R. Katti", role: "Managing Director, NYSS, Airoli" },
-      { name: "Dr. S. D. Sawarkar", role: "Executive Director, NYSS Airoli" },
+      {
+        name: "Hon'ble Dr. Parthsarathi Chauhan",
+        role: "Trustee, NYSS, Airoli",
+      },
     ],
   },
   {
-    title: "Conference Convenor",
-    icon: User,
-    members: [{ name: "Dr. S. D. Sawarkar", role: "Principal,DMCE & Executive Director, NYSS, Airoli" }],
+    title: "Patron and Convenor",
+    icon: Users,
+    members: [
+      {
+        name: "Dr. S. D. Sawarkar",
+        role: "Executive Director, NYSS, Airoli & Principal, DMCE, Airoli",
+      },
+    ],
   },
   {
     title: "Conference Chair & CSI CATT Representative",
@@ -83,22 +76,20 @@ const committees = [
     title: "Technical Program Committee",
     members: [
       { name: "Mr. S. S. Karve", role: "" },
-      { name: "Dr. J. D Sawarkar", role: "" },
+      { name: "Dr. J. D. Sawarkar", role: "" },
       { name: "Mrs. Pranita Chavan", role: "" },
       { name: "Mrs. Sonali Ramteke", role: "" },
-      { name: "Mr. Hemant Chaudhari", role: "" },
-      { name: "Mr. N. N. Tidke", role: "" },
+      { name: "Ms. R. More", role: "" },
     ],
   },
   {
-    title: "Reviewer Appointing Committee",
+    title: "Reviewer Appointed Committee",
     members: [
-      { name: "Dr. P. Y. Itankar", role: "" },
       { name: "Mr. J. Mathew", role: "" },
       { name: "Mrs. J. A. Gaikawad", role: "" },
-      { name: "Mr. R. N. Mendhe", role: "" },
       { name: "Dr. Shailaja Mohite", role: "" },
-      { name: "Mrs. Saranaya Vinod", role: "" },
+      { name: "Mr. Gaurav Birajdar", role: "" },
+      { name: "Mrs. Saranya Vinod", role: "" },
     ],
   },
   {
@@ -106,43 +97,34 @@ const committees = [
     members: [
       { name: "Mrs. S. N. Chaudhari", role: "" },
       { name: "Dr. S. A. Mithbavkar", role: "" },
+      { name: "Mr. J. Mathew", role: "" },
       { name: "Ms. A. Rakshe", role: "" },
-      { name: "Mrs. Prajakta Lad", role: "" },
     ],
   },
   {
     title: "Finance Committee",
     members: [
-      { name: "Dr. A. P. Pande", role: "" },
       { name: "Dr. C. M. Raut", role: "" },
+      { name: "Dr. J. D. Sawarkar", role: "" },
       { name: "Dr. J. R. Nandwalkar", role: "" },
       { name: "Mrs. Sushma Rathi", role: "" },
-      { name: "Ms. Neha Kukade", role: "" },
-    ],
-  },
-  {
-    title: "Certificate Committee",
-    members: [
-      { name: "Mr. R.N. Mendhe", role: "" },
-      { name: "Mrs. Pranita Chavan", role: "" },
-      { name: "Dr. Shailaja Mohite", role: "" },
-      { name: "Ms. Neha Kukade", role: "" },
-      { name: "Mrs. Saranaya Vinod", role: "" },
+      { name: "Mrs. Pralya Shete", role: "" },
+      { name: "Mr. Gaurav Birajdar", role: "" },
     ],
   },
   {
     title: "Advisory Committee",
     members: [
-      { name: "Dr. S. D. Sawarkar", role: "Executive Director, NYSS, Airoli" },
-      { name: "Dr. D. J. Pete", role: "Dean Academics" },
+      { name: "Dr. P. A. Dode", role: "Academic Dean, DMCE, Airoli" },
       { name: "Dr. A. P. Patil", role: "Director T & P" },
       { name: "Dr. U. Pawar", role: "VP & HOD, Mech Engg" },
-      { name: "Dr. A. V. Dubewar", role: "HOD, H & S" },
-      { name: "Dr. S. M. Patil", role: "HOD, AI and DS Engg" },
-      { name: "Mr. S. R. Jajoo", role: "HOD, E & T Engg" },
       { name: "Dr. S. B. Patil", role: "HOD, Civil Engg" },
-      { name: "Dr. S. M. Deshmukh", role: "HOD, Chem Engg" },
+      { name: "Dr. S. M. Patil", role: "HOD, AI and DS Engg" },
+      { name: "Mr. N. M. Deshmukh", role: "HOD, H & S" },
+      { name: "Dr. S. Dhokpande", role: "HOD, Chem Engg" },
       { name: "Dr. V. S. Kubde", role: "HOD, IT" },
+      { name: "Mr. S. R. Jajoo", role: "HOD, E & T Engg" },
+      { name: "Mr. R. Mohammad", role: "HOD, Civil & Infra Engg" },
     ],
   },
   {
@@ -243,12 +225,14 @@ const Committees = () => {
               {
                 name: "Dr. S. A. Mithbavkar",
                 role: "Assistant Professor, Dept. of Computer Engineering",
-                phone: "7715850099"
+                phone: "7715850099",
+                email: "shraddha.mithbavkar@dmce.ac.in",
               },
               {
                 name: "Dr. J. R. Nandwalkar",
                 role: "Assistant Professor, Dept. of Computer Engineering",
-                phone: "9833373994"
+                phone: "9833373994",
+                email: "jayant.nandwalkar@dmce.ac.in",
               }
             ].map((contact, i) => (
               <Card key={i} className="shadow-elegant border-none rounded-3xl overflow-hidden hover:scale-[1.02] transition-transform">
@@ -259,9 +243,15 @@ const Committees = () => {
                   <h3 className="font-heading text-lg sm:text-xl font-bold text-navy mb-2">
                     {contact.name}
                   </h3>
-                  <p className="text-xs sm:text-sm text-slate-500 font-medium mb-8 leading-relaxed px-4">
+                  <p className="text-xs sm:text-sm text-slate-500 font-medium mb-3 leading-relaxed px-4">
                     {contact.role}
                   </p>
+                  <a
+                    href={`mailto:${contact.email}`}
+                    className="block text-xs sm:text-sm text-primary font-semibold hover:underline mb-6 break-all"
+                  >
+                    {contact.email}
+                  </a>
                   <a
                     href={`tel:${contact.phone}`}
                     className="inline-flex items-center gap-3 px-6 py-3 bg-primary text-white rounded-full font-bold text-xs sm:text-sm uppercase tracking-widest shadow-lg shadow-primary/20 hover:bg-navy transition-all"
