@@ -3,7 +3,6 @@ import { Layout } from "@/components/Layout";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Reveal } from "@/components/Reveal";
-import { ReviewBadge, ReviewHighlight } from "@/components/ReviewBadge";
 import {
   Table,
   TableBody,
@@ -20,7 +19,6 @@ import {
   Briefcase,
   ArrowRight,
   Info,
-  MapPin,
   Wifi,
   Receipt
 } from "lucide-react";
@@ -40,18 +38,18 @@ const registrationFees = {
     {
       category: "PG, Research Scholars, and Academicians",
       icon: Users,
-      indian: "₹4,000",
-      indianCSI: "₹3,500",
-      international: "$200",
-      internationalCSI: "$175",
+      indian: "₹3,500",
+      indianCSI: "₹3,000",
+      international: "$100",
+      internationalCSI: "$75",
     },
     {
       category: "Industry Professionals",
       icon: Briefcase,
       indian: "₹6,000",
       indianCSI: "₹5,500",
-      international: "$250",
-      internationalCSI: "$225",
+      international: "$100",
+      internationalCSI: "$75",
     },
   ],
 };
@@ -80,46 +78,22 @@ const Registration = () => {
       {/* CRITICAL INFO: Mode of Participation */}
       <section className="py-12 md:py-16 bg-slate-50 border-b border-slate-100 overflow-hidden">
         <div className="container mx-auto px-4">
-          <div className="max-w-5xl mx-auto">
-            <div className="mb-6 flex justify-center">
-              <ReviewBadge
-                tone="rose"
-                label="Mode Conflict: Site says Hybrid (Offline + Online) vs. Brochure says Online Only (Google Meet)"
-              />
-            </div>
-            <div className="flex flex-col md:flex-row items-stretch justify-center gap-6 lg:gap-8">
-
-              {/* Offline Card */}
-              <Reveal className="w-full md:w-1/2" delay={200}>
-                <div className="h-full p-0.5 bg-white rounded-[2rem] shadow-sm border border-slate-100 group hover:border-primary/20 transition-all">
-                  <div className="bg-navy rounded-[1.8rem] p-6 sm:p-10 text-center text-white h-full relative overflow-hidden flex flex-col items-center">
-                    <div className="absolute top-0 right-0 w-24 h-24 bg-primary/20 rounded-full -mr-12 -mt-12 blur-2xl pointer-events-none" />
-                    <div className="inline-flex items-center justify-center w-12 h-12 sm:w-14 sm:h-14 bg-white/10 rounded-2xl mb-4 sm:mb-6">
-                      <MapPin className="text-secondary" size={24} />
-                    </div>
-                    <h3 className="text-[9px] sm:text-[10px] font-black uppercase tracking-[0.25em] text-white/40 mb-2">DMCE Students</h3>
-                    <h2 className="text-lg sm:text-2xl font-black uppercase tracking-tight mb-3 sm:mb-4 text-white">OFFLINE MODE</h2>
-                    <p className="text-white/50 text-[11px] sm:text-sm leading-relaxed max-w-[280px]">In-person attendance at the Airoli campus mandatory for internal participants.</p>
+          <div className="max-w-3xl mx-auto">
+            <Reveal delay={200}>
+              <div className="p-0.5 bg-white rounded-[2rem] shadow-sm border border-slate-100 group hover:border-primary/20 transition-all">
+                <div className="bg-navy rounded-[1.8rem] p-8 sm:p-10 text-center text-white relative overflow-hidden flex flex-col items-center">
+                  <div className="absolute top-0 right-0 w-32 h-32 bg-secondary/20 rounded-full -mr-16 -mt-16 blur-2xl pointer-events-none" />
+                  <div className="inline-flex items-center justify-center w-14 h-14 bg-white/10 rounded-2xl mb-5">
+                    <Wifi className="text-secondary" size={26} />
                   </div>
+                  <h3 className="text-[10px] font-black uppercase tracking-[0.25em] text-[#FFD700] mb-2">DMCE-GTC 2027</h3>
+                  <h2 className="text-xl sm:text-2xl font-black uppercase tracking-tight mb-3 text-white">ONLINE MODE (GOOGLE MEET)</h2>
+                  <p className="text-white/70 text-xs sm:text-sm leading-relaxed max-w-lg">
+                    The conference will be held entirely in online mode via Google Meet for all participants. E-Certificates and Conference Proceedings will be shared on the registered email ID.
+                  </p>
                 </div>
-              </Reveal>
-
-              {/* Online Card */}
-              <Reveal className="w-full md:w-1/2" delay={300}>
-                <div className="h-full p-0.5 bg-white rounded-[2rem] shadow-sm border border-slate-100 group hover:border-secondary/20 transition-all">
-                  <div className="bg-white rounded-[1.8rem] p-6 sm:p-10 text-center h-full relative overflow-hidden flex flex-col items-center border border-slate-50">
-                    <div className="absolute top-0 right-0 w-24 h-24 bg-secondary/10 rounded-full -mr-12 -mt-12 blur-2xl pointer-events-none" />
-                    <div className="inline-flex items-center justify-center w-12 h-12 sm:w-14 sm:h-14 bg-secondary/10 rounded-2xl mb-4 sm:mb-6">
-                      <Wifi className="text-secondary" size={24} />
-                    </div>
-                    <h3 className="text-[9px] sm:text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 mb-2">Non-DMCE Participants</h3>
-                    <h2 className="text-lg sm:text-2xl font-black text-navy uppercase tracking-tight mb-3 sm:mb-4">ONLINE MODE</h2>
-                    <p className="text-slate-500 text-[11px] sm:text-sm leading-relaxed max-w-[280px]">Virtual participation through our digital platform for global researchers.</p>
-                  </div>
-                </div>
-              </Reveal>
-
-            </div>
+              </div>
+            </Reveal>
           </div>
         </div>
       </section>
@@ -146,21 +120,19 @@ const Registration = () => {
                     {
                       step: "Step 01",
                       title: "Manuscript Submission",
-                      desc: "Submit your research via the official Google Form portal. Ensure all author details are accurate.",
-                      link: "https://forms.gle/vndeiaLQmg5WpjQCA",
-                      btnText: "Registration Form",
-                      reviewNote: "Old Form Link (vndeiaLQ...) — Brochure has PmfSttmQ3ZpgcEiZ8"
+                      desc: "Submit your research via the official Google Form portal. Any one author may complete the registration (max 5 authors per paper).",
+                      link: "https://forms.gle/PmfSttmQ3ZpgcEiZ8",
+                      btnText: "Registration Form"
                     },
                     {
                       step: "02",
                       title: "Peer Review & Acceptance",
-                      desc: "Your work will undergo a rigorous review. Final acceptance status will be shared by 9th April 2027.",
-                      reviewNote: "Date Conflict: Brochure says 10th March 2027"
+                      desc: "Your work will undergo a rigorous review. Final acceptance status will be shared by 10th March 2027."
                     },
                     {
                       step: "03",
                       title: "Fee Fulfillment",
-                      desc: "Complete the payment based on your category and upload the transaction proof for final confirmation."
+                      desc: "After notification of acceptance, pay the registration fees and upload the transaction proof on the form sent during notification."
                     }
                   ].map((item, idx) => (
                     <Reveal key={idx} delay={idx * 100} className="flex gap-4 sm:gap-10 group">
@@ -174,11 +146,6 @@ const Registration = () => {
                         <span className="text-[9px] sm:text-[10px] font-black uppercase tracking-[0.25em] text-primary mb-1 sm:mb-2 block">{item.step}</span>
                         <h3 className="font-bold text-navy text-base sm:text-xl mb-1 sm:mb-2 leading-snug">{item.title}</h3>
                         <p className="text-xs sm:text-base text-slate-500 font-medium leading-relaxed max-w-2xl">{item.desc}</p>
-                        {item.reviewNote && (
-                          <div className="mt-3">
-                            <ReviewBadge tone="rose" label={item.reviewNote} />
-                          </div>
-                        )}
                         {item.link && (
                           <div className="mt-4 sm:mt-6">
                             <Button asChild className="h-9 sm:h-11 bg-primary hover:bg-navy text-white text-[9px] sm:text-[10px] font-black uppercase tracking-widest rounded-full px-6 sm:px-8 shadow-md">
@@ -202,12 +169,6 @@ const Registration = () => {
                   </h2>
                   <div className="h-0.5 sm:h-1 flex-1 bg-slate-100 rounded-full" />
                 </Reveal>
-                <div>
-                  <ReviewBadge
-                    tone="rose"
-                    label="Fee Conflict: PG ₹4,000/₹3,500 vs. Brochure ₹3,500/₹3,000; Foreign $100/$75 for all categories"
-                  />
-                </div>
 
                 <Reveal className="relative group overflow-hidden sm:overflow-visible">
                   <div className="absolute -inset-1 bg-gradient-to-r from-primary/5 to-secondary/5 rounded-[2.5rem] blur-2xl opacity-50 group-hover:opacity-100 transition duration-1000 hidden sm:block"></div>
@@ -268,11 +229,6 @@ const Registration = () => {
 
                 {/* Registration QR & Link */}
                 <Reveal delay={200}>
-                  <ReviewHighlight
-                    tone="rose"
-                    label="Old 2026 QR & Form Link — Replace with 2027 QR (PmfSttmQ3ZpgcEiZ8)"
-                    className="rounded-[2.5rem] sm:rounded-[3.5rem]"
-                  >
                   <Card className="border-none bg-navy text-white rounded-[2rem] sm:rounded-[3rem] overflow-hidden shadow-2xl shadow-navy/20 text-center p-6 sm:p-10 relative">
                     <div className="absolute top-0 right-0 w-40 h-40 bg-primary/10 rounded-full -mr-20 -mt-20 blur-3xl pointer-events-none" />
                     <h3 className="text-[10px] sm:text-[11px] font-black uppercase tracking-[0.25em] text-white/40 mb-6 sm:mb-10">Official Link / QR</h3>
@@ -288,10 +244,9 @@ const Registration = () => {
                     </div>
 
                     <Button asChild className="w-full bg-[#FFD700] hover:bg-white text-navy font-black text-[10px] sm:text-xs uppercase tracking-[0.2em] rounded-full py-6 sm:py-8 shadow-xl border-none">
-                      <a href="https://forms.gle/vndeiaLQmg5WpjQCA" target="_blank" rel="noopener noreferrer">Registration Portal</a>
+                      <a href="https://forms.gle/PmfSttmQ3ZpgcEiZ8" target="_blank" rel="noopener noreferrer">Registration Portal</a>
                     </Button>
                   </Card>
-                  </ReviewHighlight>
                 </Reveal>
 
                 {/* CRITICAL INFO: Bank Details (Passbook Style) */}
@@ -328,7 +283,7 @@ const Registration = () => {
                             </div>
                           </div>
                           <div className="pt-4 sm:pt-6 border-t border-slate-50">
-                            <p className="text-[9px] sm:text-[10px] font-black text-slate-300 uppercase tracking-widest mb-1">Airoli, Mumbai 400708</p>
+                            <p className="text-[9px] sm:text-[10px] font-black text-slate-400 uppercase tracking-widest mb-1 leading-relaxed">Panchasheel Commercial Complex, 1st floor, Sector 4, Airoli, Mumbai 400708</p>
                           </div>
                         </div>
                       </CardContent>

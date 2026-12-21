@@ -1,5 +1,4 @@
 import { Layout } from "@/components/Layout";
-import { ReviewBadge } from "@/components/ReviewBadge";
 import {
   Calendar,
   Clock,
@@ -14,32 +13,27 @@ import {
 const schedule = [
   {
     event: "Online Paper Submission Starts",
-    date: "1st Feb 2027",
+    date: "10th Jan 2027",
     icon: FileText,
   },
   {
     event: "Last date of paper submission",
-    date: "27th March 2027",
+    date: "8th March 2027",
     icon: Clock,
   },
   {
     event: "Notification of Acceptance",
-    date: "9th April 2027",
+    date: "10th March 2027",
     icon: CheckCircle,
-  },
-  {
-    event: "Author Registration and Camera Ready Paper Submission Starts",
-    date: "10th April 2027",
-    icon: BookOpen,
   },
   {
     event: "Last date of Author Registration and Submission of Camera Ready Paper",
-    date: "17th April 2027",
-    icon: CheckCircle,
+    date: "13th March 2027",
+    icon: BookOpen,
   },
   {
     event: "(DMCE-GTC 2027) Conference",
-    date: "28th - 29th April 2027",
+    date: "18th - 19th March 2027",
     icon: Calendar,
     highlight: true
   },
@@ -69,15 +63,11 @@ const ImportantDates = () => {
 
             {/* Timeline Column */}
             <div className="lg:col-span-12 xl:col-span-7">
-              <div className="mb-10 sm:mb-14 space-y-4">
+              <div className="mb-10 sm:mb-14">
                 <h2 className="text-2xl sm:text-3xl font-black text-navy uppercase tracking-tighter flex items-center gap-4">
                   Conference Timeline
                   <div className="h-1 flex-1 bg-slate-100 rounded-full hidden sm:block" />
                 </h2>
-                <ReviewBadge
-                  tone="rose"
-                  label="Date Conflict: Site says Feb 1 – Apr 29, 2027 vs. 2027 Brochure says Jan 10 – Mar 19, 2027 — Confirm"
-                />
               </div>
 
               <div className="space-y-0 relative">
@@ -128,25 +118,19 @@ const ImportantDates = () => {
 
                     <ul className="space-y-4 sm:space-y-5">
                       {[
-                        "Original, unpublished research papers are invited",
+                        "Original, unpublished research papers are invited (max 5 authors per paper)",
+                        "Similarity index must be less than 10%",
                         "All papers will undergo rigorous peer review",
+                        "Conference will be held in online mode (Google Meet)",
                         "Accepted and presented papers will be published in Conference Proceedings",
-                        "Selected high-quality papers will be forwarded to a Web of Science indexed journal",
-                        "Journal acceptance subject to norms; additional charges handled by authors"
+                        "Best 25 selected papers will be forwarded to Indian Journal of Technical Education (IJTE), published by ISTE, New Delhi",
+                        "No additional processing charges for publication in the journal (acceptance subject to journal review)"
                       ].map((text, i) => (
                         <li key={i} className="flex gap-4 group">
                           <div className="mt-1.5 shrink-0 w-1.5 h-1.5 rounded-full bg-primary group-hover:scale-150 transition-transform" />
-                          <div className="space-y-1.5">
-                            <p className="text-sm text-slate-600 leading-relaxed font-semibold">
-                              {text}
-                            </p>
-                            {text.includes("Web of Science") && (
-                              <ReviewBadge
-                                tone="rose"
-                                label="Conflict: Brochure says Best 25 → IJTE (No Fee)"
-                              />
-                            )}
-                          </div>
+                          <p className="text-sm text-slate-600 leading-relaxed font-semibold">
+                            {text}
+                          </p>
                         </li>
                       ))}
                     </ul>

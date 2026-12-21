@@ -4,7 +4,6 @@ import { SectionHeader } from "@/components/SectionHeader";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { ConferenceTracks } from "@/components/ConferenceTracks";
-import { ReviewBadge } from "@/components/ReviewBadge";
 import {
   FileText,
   CheckCircle,
@@ -76,32 +75,25 @@ const CallForPapers = () => {
               <div className="space-y-4">
                 {[
                   "Original and unpublished research work only.",
+                  "Maximum five authors are allowed per paper.",
                   "Papers must follow the standard conference template.",
                   "All figures, tables, and equations must be high resolution.",
                   "Proper referencing in designated format is mandatory.",
-                  "Similarity index must be within acceptable limits (max 15-20%).",
-
+                  "Similarity index must be less than 10%.",
+                  "The conference will be held in online mode (Google Meet).",
+                  "E-Certificates will be issued to all authors and proceedings shared via registered email.",
                 ].map((text, i) => (
                   <div key={i} className="flex gap-4 group">
                     <Dot className="h-6 w-6 text-primary shrink-0 -mt-1 group-hover:scale-150 transition-transform" />
-                    <div className="space-y-1.5">
-                      <p className="text-sm text-slate-600 leading-relaxed font-semibold">
-                        {text}
-                      </p>
-                      {text.includes("Similarity index") && (
-                        <ReviewBadge
-                          tone="rose"
-                          label="Conflict: CFP says 15–20% vs. 2027 Brochure & PaperSubmission say <10%"
-                        />
-                      )}
-                    </div>
+                    <p className="text-sm text-slate-600 leading-relaxed font-semibold">
+                      {text}
+                    </p>
                   </div>
                 ))}
               </div>
 
-              <div className="pt-6 space-y-3">
-                <ReviewBadge label="Old Google Doc Template Link — Verify/Replace for 2027" />
-                <a href="https://docs.google.com/document/d/1TABtQDZa7sEhSwmTX2qWEtzzxrPZbizy/edit" target="_blank" rel="noopener noreferrer" className="block group">
+              <div className="pt-6">
+                <a href="https://docs.google.com/document/d/1TABtQDZa7sEhSwmTX2qWEtzzxrPZbizy/edit?usp=sharing&ouid=109566136825878448708&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer" className="block group">
                   <Card className="border-2 border-dashed border-slate-200 bg-white hover:border-primary/40 transition-colors shadow-none rounded-[1.5rem] group cursor-pointer">
                     <CardContent className="p-6 flex items-center justify-between">
                       <div className="flex items-center gap-4">
@@ -148,14 +140,9 @@ const CallForPapers = () => {
                       <Award size={20} className="text-secondary" />
                     </div>
                     <div>
-                      <h4 className="font-bold text-navy text-sm mb-1">WoS Indexed Journals</h4>
-                      <p className="text-xs text-slate-500 leading-relaxed font-medium">1. High-quality papers will be recommended for publication in Web of Science indexed journals.</p>
-                      <p className="text-xs text-slate-500 leading-relaxed font-medium">2. Journal acceptance is subject to journal norms; additional publication charges, if any, will be borne by authors</p>
-                      <ReviewBadge
-                        tone="rose"
-                        label="Conflict: Site says WoS (Paid) vs. Brochure says Best 25 → IJTE (No Fee)"
-                        className="mt-2.5"
-                      />
+                      <h4 className="font-bold text-navy text-sm mb-1">IJTE Journal (ISTE, New Delhi)</h4>
+                      <p className="text-xs text-slate-500 leading-relaxed font-medium">1. Best 25 selected papers will be forwarded to the Indian Journal of Technical Education (IJTE), published by ISTE, New Delhi.</p>
+                      <p className="text-xs text-slate-500 leading-relaxed font-medium">2. Acceptance depends on the journal authority and review process. No additional processing charges apply for journal publication.</p>
                     </div>
                   </div>
                 </div>

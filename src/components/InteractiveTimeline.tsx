@@ -14,7 +14,7 @@ interface TimelineEvent {
 const timelineEvents: TimelineEvent[] = [
   {
     id: "1",
-    date: "1st February 2027",
+    date: "10th January 2027",
     title: "Paper Submission Opens",
     description: "Start submitting your research papers through our online submission portal.",
     icon: <FileText className="h-5 w-5" />,
@@ -22,7 +22,7 @@ const timelineEvents: TimelineEvent[] = [
   },
   {
     id: "2",
-    date: "27th March 2027",
+    date: "8th March 2027",
     title: "Submission Deadline",
     description: "Last date to submit your research papers for review.",
     icon: <Send className="h-5 w-5" />,
@@ -30,7 +30,7 @@ const timelineEvents: TimelineEvent[] = [
   },
   {
     id: "3",
-    date: "9th April 2027",
+    date: "10th March 2027",
     title: "Acceptance Notification",
     description: "Authors will be notified about the acceptance of their papers.",
     icon: <Bell className="h-5 w-5" />,
@@ -38,17 +38,17 @@ const timelineEvents: TimelineEvent[] = [
   },
   {
     id: "4",
-    date: "10th - 17th April 2027",
-    title: "Author Registration",
-    description: "Registration and camera-ready paper submission period for accepted papers.",
+    date: "13th March 2027",
+    title: "Author Registration & Camera-Ready",
+    description: "Last date for author registration and camera-ready paper submission for accepted papers.",
     icon: <UserCheck className="h-5 w-5" />,
     status: "upcoming",
   },
   {
     id: "5",
-    date: "28th - 29th April 2027",
+    date: "18th - 19th March 2027",
     title: "DMCE-GTC 2027 Conference",
-    description: "Two days of presentations, networking, and knowledge exchange.",
+    description: "Two days of online presentations (Google Meet), networking, and knowledge exchange.",
     icon: <Presentation className="h-5 w-5" />,
     status: "upcoming",
   },

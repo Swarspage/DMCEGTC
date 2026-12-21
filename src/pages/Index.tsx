@@ -32,35 +32,32 @@ import {
 } from "lucide-react";
 import { Dialog, DialogContent, DialogTrigger } from "@/components/ui/dialog";
 import { ConferenceTracks } from "@/components/ConferenceTracks";
-import { ReviewBadge, ReviewHighlight } from "@/components/ReviewBadge";
 
 import heroBg from "@/assets/image.png";
 import posterImg from "@/assets/Poster.jpg";
 import dmceLogo from "@/assets/website-dmce.png";
 
 const Index = () => {
-  const conferenceDate = new Date("2027-04-28T09:00:00");
+  const conferenceDate = new Date("2027-03-18T09:00:00+05:30");
 
   const quickDates = [
-    { label: "Paper Submission Starts", date: "1st Feb 2027" },
-    { label: "Final Submission Deadline", date: "27th March 2027" },
-    { label: "Notification of Acceptance", date: "9th April 2027" },
+    { label: "Paper Submission Starts", date: "10th Jan 2027" },
+    { label: "Final Submission Deadline", date: "8th March 2027" },
+    { label: "Notification of Acceptance", date: "10th March 2027" },
   ];
 
   const highlights = [
     {
       icon: ShieldCheck,
-      title: "WoS Indexed",
-      desc: "Selected papers forwarded to Web of Science journals.",
-      color: "text-secondary",
-      reviewNote: "Conflict: Brochure says Best 25 → IJTE (No Fee)"
+      title: "IJTE Journal",
+      desc: "Best 25 selected papers forwarded to IJTE (ISTE, New Delhi) with no extra charges.",
+      color: "text-secondary"
     },
     {
       icon: Trophy,
       title: "Cash Awards",
       desc: "Best paper awards with cash prizes for the Main Track.",
-      color: "text-amber-500",
-      reviewNote: "3 Prizes (₹4k/₹3k/₹2k) — Confirm"
+      color: "text-amber-500"
     }
   ];
 
@@ -87,19 +84,13 @@ const Index = () => {
               <div className="inline-flex items-center gap-4 glass-dark rounded-full px-5 py-2.5 mb-10 shadow-xl border-white/20">
                 <div className="flex items-center gap-2 text-white">
                   <Calendar size={16} className="text-[#FFD700]" />
-                  <span className="text-[12px] font-black uppercase tracking-widest">28-29 April 2027</span>
+                  <span className="text-[12px] font-black uppercase tracking-widest">18-19 March 2027</span>
                 </div>
                 <div className="w-px h-4 bg-white/20" />
                 <div className="flex items-center gap-2 text-white">
                   <MapPin size={16} className="text-[#FFD700]" />
-                  <span className="text-[12px] font-black uppercase tracking-widest">Airoli, Navi Mumbai</span>
+                  <span className="text-[12px] font-black uppercase tracking-widest">Online • DMCE Airoli</span>
                 </div>
-              </div>
-              <div className="mb-8 -mt-6 flex justify-center">
-                <ReviewBadge
-                  tone="rose"
-                  label="Date Conflict: Site says 28–29 April 2027 vs. Brochure/Poster say 18–19 March 2027"
-                />
               </div>
             </Reveal>
 
@@ -213,16 +204,11 @@ const Index = () => {
               </div>
 
               <div className="grid grid-cols-2 gap-6 pt-4">
-                <ReviewHighlight
-                  label="Updated 34+ → 38+ (Founded 1988) — Confirm"
-                  className="p-3"
-                >
-                  <div className="space-y-1">
-                    <div className="text-3xl font-black text-primary">38+</div>
-                    <p className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Years of Prestige</p>
-                  </div>
-                </ReviewHighlight>
-                <div className="space-y-1 pt-3">
+                <div className="space-y-1">
+                  <div className="text-3xl font-black text-primary">38+</div>
+                  <p className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Years of Prestige</p>
+                </div>
+                <div className="space-y-1">
                   <div className="text-3xl font-black text-secondary">A Grade</div>
                   <p className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">NAAC Accreditation</p>
                 </div>
@@ -326,9 +312,6 @@ const Index = () => {
                           className="w-full h-full object-contain"
                         />
                       </div>
-                      <div className="mt-4">
-                        <ReviewBadge label="Poster says 18–19 Mar 2027 & has typos (ENGGINEERING, SUBMISSIO, REGESTRAION, ORAGINZER, NANDWALKER)" />
-                      </div>
 
                     </CardContent>
                   </Card>
@@ -384,18 +367,12 @@ const Index = () => {
                       </a>
                     </Button>
                   </div>
-                  <ReviewBadge label="Brochure has internal 2026 text (Dates table: GTC 2026; Fees table: Apr 28–29, 2026) — Fix PDF" />
                 </CardContent>
               </Card>
             </Reveal>
 
          {/* PROCEEDINGS CARD */}
 <Reveal delay={300}>
-  <ReviewHighlight
-    tone="rose"
-    label="Verify Archive: Relabeled 2027 in commit 0aa327a — Confirm if 2026 Proceedings PDF"
-    className="rounded-[2.4rem]"
-  >
   <Card className="border-white/10 bg-white/5 backdrop-blur-sm rounded-[2rem] overflow-hidden shadow-2xl flex flex-col">
     <CardContent className="p-6 sm:p-8 flex flex-col space-y-6">
       <div className="flex items-center gap-4">
@@ -448,7 +425,6 @@ const Index = () => {
       </div>
     </CardContent>
   </Card>
-  </ReviewHighlight>
 </Reveal>
 
 
@@ -488,11 +464,6 @@ const Index = () => {
                     <div className="space-y-2 flex-grow">
                       <h4 className="text-lg font-black text-navy uppercase tracking-tight">{item.title}</h4>
                       <p className="text-xs text-slate-500 font-medium leading-relaxed">{item.desc}</p>
-                      {item.reviewNote && (
-                        <div className="pt-2 flex justify-center">
-                          <ReviewBadge tone="rose" label={item.reviewNote} />
-                        </div>
-                      )}
                     </div>
                     <Link to="/publication" className="inline-flex items-center gap-2 text-[10px] font-black uppercase tracking-widest text-primary/40 group-hover:text-primary transition-colors justify-center">
                       View Details <ArrowRight size={12} />
@@ -596,15 +567,9 @@ const Index = () => {
               <Reveal delay={200}>
                 <Card className="border-none shadow-2xl rounded-[2.5rem] bg-navy text-white overflow-hidden p-8 sm:p-10 relative">
                   <div className="absolute top-0 right-0 w-32 h-32 bg-primary/20 rounded-full -mr-16 -mt-16 blur-2xl pointer-events-none" />
-                  <div className="flex items-center gap-3 mb-4">
+                  <div className="flex items-center gap-3 mb-10">
                     <Clock className="text-[#FFD700]" size={20} />
                     <h3 className="text-xs font-black uppercase tracking-widest text-[#FFD700]">Upcoming Deadlines</h3>
-                  </div>
-                  <div className="mb-8">
-                    <ReviewBadge
-                      tone="rose"
-                      label="Date Conflict: Brochure says Jan 10 – Mar 19, 2027"
-                    />
                   </div>
                   <div className="space-y-8">
                     {quickDates.map((d, i) => (

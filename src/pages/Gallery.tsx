@@ -2,7 +2,6 @@ import { useSearchParams } from "react-router-dom";
 import { Layout } from "@/components/Layout";
 import { Gallery } from "@/components/Gallery";
 import { Reveal } from "@/components/Reveal";
-import { ReviewBadge } from "@/components/ReviewBadge";
 import { Button } from "@/components/ui/button";
 import {
   Archive,
@@ -115,9 +114,6 @@ const GalleryPage = () => {
                 achievers by edition year.
               </p>
             </Reveal>
-            <div className="flex justify-center pt-1">
-              <ReviewBadge label="Redesigned: 2026 Archive vs. 2027 Upcoming — Confirm with Faculty" />
-            </div>
           </div>
         </div>
       </section>

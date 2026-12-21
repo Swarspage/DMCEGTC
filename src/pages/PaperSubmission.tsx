@@ -165,7 +165,7 @@ const PaperSubmission = () => {
                       </p>
                       <Button asChild size="sm">
                         <a
-                          href="https://forms.gle/vndeiaLQmg5WpjQCA"
+                          href="https://forms.gle/PmfSttmQ3ZpgcEiZ8"
                           target="_blank"
                           rel="noopener noreferrer"
                         >
@@ -206,7 +206,7 @@ const PaperSubmission = () => {
                       <p className="text-muted-foreground text-sm">
                         You will receive notification of acceptance on{" "}
                         <span className="font-medium text-primary">
-                          9th April 2027
+                          10th March 2027
                         </span>
                         .
                       </p>
@@ -227,7 +227,7 @@ const PaperSubmission = () => {
                         Submit the final camera-ready version and complete
                         registration by{" "}
                         <span className="font-medium text-primary">
-                          17th April 2027
+                          13th March 2027
                         </span>
                         .
                       </p>
@@ -256,7 +256,7 @@ const PaperSubmission = () => {
               className="bg-gold hover:bg-gold-dark text-secondary-foreground"
             >
               <a
-                href="https://forms.gle/vndeiaLQmg5WpjQCA"
+                href="https://forms.gle/PmfSttmQ3ZpgcEiZ8"
                 target="_blank"
                 rel="noopener noreferrer"
               >

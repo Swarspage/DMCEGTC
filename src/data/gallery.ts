@@ -2,6 +2,9 @@ import {
   Award,
   Calendar,
   Cpu,
+  Medal,
+  Mic2,
+  Presentation,
   Users,
   type LucideIcon,
 } from "lucide-react";
@@ -10,6 +13,13 @@ import awardCeremonyImg from "@/assets/gtc-1.jpg";
 import presentationImg from "@/assets/gtc-session.jpg";
 import committeeImg from "@/assets/gtc-com.jpg";
 import networkingImg from "@/assets/gtc-com1.jpg";
+import facultyStageImg from "@/assets/gtc_fac.jpg";
+import facultyGroupImg from "@/assets/gtc-faculty2.jpg";
+import trackDiscussionImg from "@/assets/PHOTO-2026-05-06-09-09-19.jpg";
+import medalCeremonyImg from "@/assets/PHOTO-2026-05-06-09-09-19(3).jpg";
+import valedictoryImg from "@/assets/PHOTO-2026-05-06-09-09-19(5).jpg";
+import chiefGuestMementoImg from "@/assets/PHOTO-2026-05-06-09-09-19(6).jpg";
+import labEvaluationImg from "@/assets/PHOTO-2026-05-06-09-09-19(9).jpg";
 import posterImg2027 from "@/assets/Poster.jpg";
 
 export type EditionYear = "2027" | "2026";
@@ -37,7 +47,6 @@ export interface GalleryItem {
   description: string;
   icon: LucideIcon;
   featured?: boolean;
-  reviewNote?: string;
 }
 
 export interface EditionGalleryData {
@@ -59,7 +68,7 @@ export const galleryByYear: Record<EditionYear, EditionGalleryData> = {
     subtitle: "Current Edition",
     status: "Upcoming",
     summary:
-      "Official promotional assets for DMCE-GTC 2027. Session photos, panel highlights, and Best Paper Award winners will be published after the conference concludes.",
+      "Official promotional assets for DMCE-GTC 2027 (18–19 March 2027). Session highlights and Best Paper Award winners will be published after the conference concludes.",
     achieverTitle: "GTC 2027 Achievers",
     achieverSubtitle:
       "Best Paper Award winners for the Main Track will be announced after the conference.",
@@ -74,7 +83,6 @@ export const galleryByYear: Record<EditionYear, EditionGalleryData> = {
           "Official promotional poster for DMCE-GTC 2027 outlining the merged Computer & Electronics track and organizing committee.",
         icon: Calendar,
         featured: true,
-        reviewNote: "Confirm dates (18–19 Mar) & fix typos on poster",
       },
     ],
   },
@@ -147,24 +155,87 @@ export const galleryByYear: Record<EditionYear, EditionGalleryData> = {
       },
       {
         id: 202602,
+        src: chiefGuestMementoImg,
+        title: "Felicitation of Chief Guest",
+        category: "Awards",
+        description:
+          "Dr. Suresh Shan (Chairperson, CSI) receiving a memento of appreciation from Dr. D. J. Pete and Dr. C. M. Raut.",
+        icon: Award,
+      },
+      {
+        id: 202603,
+        src: medalCeremonyImg,
+        title: "Medal & Certificate Presentation",
+        category: "Awards",
+        description:
+          "Dignitaries presenting medals and certificates of appreciation during the DMCE-GTC 2026 valedictory ceremony.",
+        icon: Medal,
+      },
+      {
+        id: 202604,
+        src: valedictoryImg,
+        title: "Valedictory & Closing Address",
+        category: "Sessions",
+        description:
+          "Dignitaries addressing and applauding participants on the DMCE-GTC 2026 stage during the closing ceremony.",
+        icon: Mic2,
+      },
+      {
+        id: 202605,
         src: presentationImg,
         title: "Inaugural & Keynote Session",
         category: "Sessions",
         description:
-          "Academic and industry leaders addressing participants during the DMCE-GTC 2026 conference proceedings.",
+          "Academic and industry leaders seated on the dais during the opening session of DMCE-GTC 2026.",
         icon: Cpu,
       },
       {
-        id: 202603,
+        id: 202606,
+        src: trackDiscussionImg,
+        title: "Technical Track Interaction",
+        category: "Sessions",
+        description:
+          "Invited guest engaging with faculty and student researchers during a DMCE-GTC 2026 technical track session.",
+        icon: Presentation,
+      },
+      {
+        id: 202607,
+        src: labEvaluationImg,
+        title: "Paper Evaluation & Lab Session",
+        category: "Sessions",
+        description:
+          "Invited reviewers and faculty evaluating research presentations inside the Computer Engineering laboratory.",
+        icon: Presentation,
+      },
+      {
+        id: 202608,
+        src: facultyStageImg,
+        title: "Faculty & Dignitaries on Stage",
+        category: "Community",
+        description:
+          "Organizing faculty members and invited guests posing together at the DMCE-GTC 2026 stage display.",
+        icon: Users,
+      },
+      {
+        id: 202609,
+        src: facultyGroupImg,
+        title: "Department Faculty Group Photo",
+        category: "Community",
+        description:
+          "Faculty members of the Department of Computer Engineering with conference guests at DMCE-GTC 2026.",
+        icon: Users,
+      },
+      {
+        id: 202610,
         src: committeeImg,
-        title: "Organizing Committee & Guests",
+        title: "Organizing Committee & Student Team",
         category: "Community",
         description:
           "Faculty coordinators, invited dignitaries, and student volunteers gathered on stage during DMCE-GTC 2026.",
         icon: Users,
       },
       {
-        id: 202604,
+        id: 202611,
         src: networkingImg,
         title: "DMCE-GTC 2026 Group Photo",
         category: "Community",
@@ -177,4 +248,3 @@ export const galleryByYear: Record<EditionYear, EditionGalleryData> = {
 };
 
 export const editionOrder: EditionYear[] = ["2027", "2026"];
-

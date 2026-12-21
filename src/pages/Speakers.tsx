@@ -2,7 +2,6 @@ import { Link } from "react-router-dom";
 import { Layout } from "@/components/Layout";
 import { SectionHeader } from "@/components/SectionHeader";
 import { Card, CardContent } from "@/components/ui/card";
-import { ReviewBadge, ReviewHighlight } from "@/components/ReviewBadge";
 import { User, Mic2, Star, BadgeCheck } from "lucide-react";
 import shansir from "@/assets/Dr. Suresh Shan.jpg";
 
@@ -53,13 +52,7 @@ const Speakers = () => {
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
               {speakers.map((speaker, index) => (
-                <ReviewHighlight
-                  key={index}
-                  tone="rose"
-                  label="To Be Confirmed for 2027"
-                  className="rounded-[2.5rem]"
-                >
-                <Card className="group border-none shadow-none bg-transparent overflow-visible">
+                <Card key={index} className="group border-none shadow-none bg-transparent overflow-visible">
                   <CardContent className="p-0 space-y-6">
                     {/* Speaker Image Placeholder */}
                     <div className="relative aspect-[4/5] rounded-[2rem] overflow-hidden bg-slate-100 border border-slate-100 transition-all duration-500 group-hover:shadow-2xl group-hover:shadow-primary/20 group-hover:-translate-y-2">
@@ -101,7 +94,6 @@ const Speakers = () => {
                     </div>
                   </CardContent>
                 </Card>
-                </ReviewHighlight>
               ))}
             </div>
 
@@ -132,19 +124,15 @@ const Speakers = () => {
               Become a part of the conversation. If you wish to present your research at DMCE-GTC 2027,
               please explore our submission guidelines and submit your manuscript today.
             </p>
-            <div className="pt-4 flex flex-col items-center gap-4">
+            <div className="pt-4 flex justify-center">
               <a
-                href="https://forms.gle/vndeiaLQmg5WpjQCA"
+                href="https://forms.gle/PmfSttmQ3ZpgcEiZ8"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-8 py-3 bg-primary text-white font-black text-xs uppercase tracking-[0.2em] rounded-full shadow-lg shadow-primary/20 hover:bg-navy hover:-translate-y-1 transition-all"
               >
                 Submit Your Paper
               </a>
-              <ReviewBadge
-                tone="rose"
-                label="Old Form Link (vndeiaLQ...) — Replace with 2027 Form (PmfSttmQ3ZpgcEiZ8)"
-              />
             </div>
           </div>
         </div>

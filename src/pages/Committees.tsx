@@ -1,7 +1,6 @@
 import { Layout } from "@/components/Layout";
 import { SectionHeader } from "@/components/SectionHeader";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { ReviewBadge } from "@/components/ReviewBadge";
 import { Phone, User, Users, ShieldCheck, GraduationCap, Building2 } from "lucide-react";
 
 const committees = [
@@ -190,9 +189,6 @@ const Committees = () => {
       <section className="py-12 sm:py-20 bg-white">
         <div className="container px-4">
           <div className="max-w-6xl mx-auto space-y-12 sm:space-y-16">
-            <div className="flex justify-center">
-              <ReviewBadge label="Verify against 2027 Brochure: Chief Patrons, Dean/HOD Advisory & Reviewer lists differ slightly" />
-            </div>
             {committees.map((committee, index) => (
               <div key={index} className="space-y-6 sm:space-y-8 animate-fade-in">
                 <div className="flex items-center gap-4 group">

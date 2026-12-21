@@ -7,7 +7,6 @@ import {
 } from "@/components/ui/dialog";
 import { Card, CardContent } from "@/components/ui/card";
 import { Reveal } from "@/components/Reveal";
-import { ReviewBadge } from "@/components/ReviewBadge";
 import { Eye } from "lucide-react";
 import type { EditionYear, GalleryItem } from "@/data/gallery";
 
@@ -69,11 +68,7 @@ export const Gallery = ({ items, edition }: GalleryProps) => {
               <Dialog>
                 <DialogTrigger asChild>
                   <Card
-                    className={`group relative overflow-hidden rounded-[2rem] shadow-elegant hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-500 cursor-zoom-in bg-white h-full ${
-                      item.reviewNote
-                        ? "border-2 border-dashed border-amber-400 animate-review-border"
-                        : "border-slate-200"
-                    }`}
+                    className="group relative overflow-hidden border-slate-200 rounded-[2rem] shadow-elegant hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-500 cursor-zoom-in bg-white h-full"
                     onClick={() => setSelectedItem(item)}
                   >
                     <CardContent className="p-0 flex flex-col h-full">
@@ -110,7 +105,7 @@ export const Gallery = ({ items, edition }: GalleryProps) => {
                       </div>
 
                       {/* Content panel */}
-                      <div className="p-6 sm:p-7 flex-grow flex flex-col justify-between gap-3">
+                      <div className="p-6 sm:p-7 flex-grow flex flex-col justify-between">
                         <div>
                           <h3 className="font-heading text-lg font-black text-navy uppercase tracking-tight group-hover:text-primary transition-colors">
                             {item.title}
@@ -119,11 +114,6 @@ export const Gallery = ({ items, edition }: GalleryProps) => {
                             {item.description}
                           </p>
                         </div>
-                        {item.reviewNote && (
-                          <div>
-                            <ReviewBadge label={item.reviewNote} />
-                          </div>
-                        )}
                       </div>
                     </CardContent>
                   </Card>

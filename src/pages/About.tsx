@@ -12,7 +12,6 @@ import {
   Network
 } from "lucide-react";
 import { ConferenceTracks } from "@/components/ConferenceTracks";
-import { ReviewBadge } from "@/components/ReviewBadge";
 import dmceLogo from "@/assets/website-dmce.png";
 
 const About = () => {
@@ -54,14 +53,8 @@ const About = () => {
                   The Department of Computer Engineering at <span className="font-bold text-primary">Datta Meghe College of Engineering</span> is proud to organize the <span className="font-bold underline decoration-secondary/30 underline-offset-4">Global Tech Convergence: International Conference on Computing and IT Advancements 2027 (DMCE-GTC 2027)</span>.
                 </p>
                 <p>
-                  Scheduled for <span className="font-semibold text-navy">28th and 29th April 2027</span>, this conference serves as an international platform for researchers, academicians, and industry professionals to exchange knowledge and discuss emerging frontiers in technology.
+                  Scheduled for <span className="font-semibold text-navy">18th and 19th March 2027</span>, this conference serves as an international platform for researchers, academicians, and industry professionals to exchange knowledge and discuss emerging frontiers in technology.
                 </p>
-                <div>
-                  <ReviewBadge
-                    tone="rose"
-                    label="Date Conflict: Brochure/Poster say 18th & 19th March 2027 — Confirm"
-                  />
-                </div>
                 <div className="flex items-center gap-3 p-3 sm:p-4 bg-secondary/5 border-l-4 border-secondary rounded-r-xl mt-4">
                   <Network className="text-secondary shrink-0 h-5 w-5" />
                   <p className="text-xs sm:text-sm font-medium text-navy">

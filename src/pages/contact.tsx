@@ -2,7 +2,6 @@ import React from "react";
 import { Layout } from "@/components/Layout";
 import { Reveal } from "@/components/Reveal";
 import { SectionHeader } from "@/components/SectionHeader";
-import { ReviewBadge } from "@/components/ReviewBadge";
 import { Phone, MapPin, User, Mail, type LucideIcon } from "lucide-react";
 
 const ContactCard = ({ name, role, phone, email, icon: Icon }: { name: string; role: string; phone?: string; email?: string; icon: LucideIcon }) => (
@@ -51,24 +50,23 @@ const Contact = () => {
                             {/* Official Representatives */}
                             <Reveal delay={100}>
                                 <div>
-                                    <h2 className="text-2xl font-bold text-navy mb-3 flex items-center gap-3">
+                                    <h2 className="text-2xl font-bold text-navy mb-6 flex items-center gap-3">
                                         <span className="h-8 w-1 bg-primary rounded-full" />
                                         Official Representatives
                                     </h2>
-                                    <div className="mb-5">
-                                        <ReviewBadge label="Brochure also lists @dmce.ac.in emails — Add them?" />
-                                    </div>
                                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                                         <ContactCard
                                             name="Dr. S. A. Mithbavkar"
                                             role="Assistant Professor, Dept of Comp. Engg."
                                             phone="+91 7715850099"
+                                            email="shraddha.mithbavkar@dmce.ac.in"
                                             icon={User}
                                         />
                                         <ContactCard
                                             name="Dr. J. R. Nandwalkar"
                                             role="Assistant Professor, Dept of Comp. Engg."
                                             phone="+91 9833373994"
+                                            email="jayant.nandwalkar@dmce.ac.in"
                                             icon={User}
                                         />
                                     </div>
@@ -78,16 +76,10 @@ const Contact = () => {
                             {/* Student Representatives */}
                             <Reveal delay={200}>
                                 <div>
-                                    <h2 className="text-2xl font-bold text-navy mb-3 flex items-center gap-3">
+                                    <h2 className="text-2xl font-bold text-navy mb-6 flex items-center gap-3">
                                         <span className="h-8 w-1 bg-primary rounded-full" />
                                         Student Representatives
                                     </h2>
-                                    <div className="mb-5">
-                                        <ReviewBadge
-                                            tone="rose"
-                                            label="Verify 2027 Council: Brochure lists Aditya Acharya (9702396190), Piyush Bhojane (7208668343), etc."
-                                        />
-                                    </div>
                                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                                         <ContactCard
                                             name="Aditya Jambhale"

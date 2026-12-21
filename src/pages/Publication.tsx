@@ -3,7 +3,6 @@ import { SectionHeader } from "@/components/SectionHeader";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Reveal } from "@/components/Reveal";
-import { ReviewBadge, ReviewHighlight } from "@/components/ReviewBadge";
 import {
   FileText,
   Award,
@@ -61,9 +60,6 @@ const Publication = () => {
                 To encourage high-quality research, DMCE-GTC 2027 will recognize exceptional contributions in the Main Track.
               </p>
             </Reveal>
-            <div className="mb-8 flex justify-center md:justify-start">
-              <ReviewBadge label="Updated 3-prize pool (₹4,000 / ₹3,000 / ₹2,000) — Matches 2027 Brochure, Confirm" />
-            </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {[
@@ -136,8 +132,8 @@ const Publication = () => {
                         <div className="space-y-4">
                           {[
                             award.medalText,
-                            "Prestigious Excellence Certificate",
-                            "Recommendation for Premium Journal",
+                            "Winning Certificate",
+                            "Recommendation for IJTE Journal",
                             "Featured Showcase on Website",
                           ].map((item, i) => (
                             <div key={i} className="flex gap-3 items-start">
@@ -182,7 +178,7 @@ const Publication = () => {
                     <h4 className="text-[10px] sm:text-xs font-black text-[#FFD700]/60 uppercase tracking-widest mb-2">Standard Channel</h4>
                     <h3 className="text-xl sm:text-2xl font-black uppercase tracking-tight mb-4 leading-tight">Conference Proceedings</h3>
                     <p className="text-white/60 text-[13px] sm:text-sm font-medium leading-relaxed mb-8">
-                      Every paper accepted and presented at DMCE-GTC 2027 is guaranteed a spot in our official digital proceedings.
+                      Every paper accepted and presented at DMCE-GTC 2027 is published in our official digital proceedings, shared on the registered email ID.
                     </p>
                     <div className="space-y-4 pt-6 border-t border-white/5">
                       <div className="flex gap-3">
@@ -198,7 +194,7 @@ const Publication = () => {
                 </Card>
               </Reveal>
 
-              {/* Journal Publication (WoS Indexed) */}
+              {/* Journal Publication (IJTE / ISTE) */}
               <Reveal className="lg:col-span-7 order-1 lg:order-2 min-w-0" delay={400}>
                 <Card className="h-full border-white/20 shadow-2xl rounded-[2rem] sm:rounded-[2.5rem] overflow-hidden bg-white border-2">
                   <CardContent className="p-8 sm:p-12 space-y-8">
@@ -209,32 +205,28 @@ const Publication = () => {
                       <div className="min-w-0">
                         <h3 className="text-xl sm:text-2xl font-black text-navy uppercase tracking-tighter leading-tight mb-2 break-words">Journal Publication</h3>
                         <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2">
-                          <span className="text-[9px] sm:text-[10px] font-black text-white bg-secondary px-2 py-0.5 rounded uppercase tracking-widest">WoS Indexed</span>
-                          <span className="text-[10px] font-bold text-slate-400">High Impact Platform</span>
+                          <span className="text-[9px] sm:text-[10px] font-black text-white bg-secondary px-2 py-0.5 rounded uppercase tracking-widest">IJTE (ISTE)</span>
+                          <span className="text-[10px] font-bold text-slate-400">Best 25 Selected Papers</span>
                         </div>
                       </div>
                     </div>
 
                     <div className="space-y-6">
-                      <ReviewBadge
-                        tone="rose"
-                        label="Conflict: Site says WoS (Author Pays) vs. Brochure says Best 25 → IJTE (No Fee)"
-                      />
                       <p className="text-slate-600 text-[13px] sm:text-base font-medium leading-relaxed">
-                        Selected high-quality papers will be recommended for publication in <span className="text-navy font-bold">Web of Science (WoS) indexed journals</span>. This provides your work with global visibility and academic credibility.
+                        The <span className="text-navy font-bold">best 25 selected papers</span> will be forwarded to the <span className="text-navy font-bold">Indian Journal of Technical Education (IJTE)</span>, published by The Indian Society for Technical Education (ISTE), New Delhi.
                       </p>
 
                       <div className="bg-slate-50 p-6 rounded-2xl border border-slate-100 space-y-4">
                         <div className="flex items-start gap-3">
                           <AlertTriangle size={16} className="text-amber-500 shrink-0 mt-0.5" />
                           <p className="text-[11px] sm:text-xs text-slate-500 font-bold leading-relaxed italic break-words">
-                            Final acceptance is subject to the review process and quality standards of the respective journal.
+                            Final acceptance depends upon the journal authority and their review process.
                           </p>
                         </div>
                         <div className="flex items-start gap-3">
-                          <AlertTriangle size={16} className="text-amber-500 shrink-0 mt-0.5" />
-                          <p className="text-[11px] sm:text-xs text-slate-500 font-bold leading-relaxed italic break-words">
-                            Additional publication charges levied by the journal (if any) are to be borne by the authors.
+                          <CheckCircle2 size={16} className="text-emerald-600 shrink-0 mt-0.5" />
+                          <p className="text-[11px] sm:text-xs text-slate-600 font-bold leading-relaxed italic break-words">
+                            No additional processing charges apply for publication in the journal.
                           </p>
                         </div>
                       </div>
@@ -279,11 +271,6 @@ const Publication = () => {
               </Reveal>
 
               <Reveal className="relative w-full min-w-0" delay={300}>
-                <ReviewHighlight
-                  tone="rose"
-                  label="Verify Archive: Relabeled as 2027 in commit 0aa327a — Confirm if 2026 Proceedings PDF"
-                  className="rounded-[2.5rem] sm:rounded-[3rem]"
-                >
                 <div className="absolute -inset-10 bg-primary/5 rounded-full blur-3xl pointer-events-none" />
                 <Card className="border-none bg-navy rounded-[2rem] sm:rounded-[2.5rem] overflow-hidden shadow-2xl flex flex-col p-6 sm:p-10 text-white mx-0 relative">
                   <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-secondary to-primary/0" />
@@ -338,7 +325,6 @@ const Publication = () => {
                     </div>
                   </CardContent>
                 </Card>
-                </ReviewHighlight>
               </Reveal>
             </div>
           </div>
@@ -357,17 +343,11 @@ const Publication = () => {
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6 relative z-10">
               <Button asChild size="lg" className="w-full sm:w-auto bg-primary hover:bg-navy text-white font-black text-[10px] uppercase tracking-widest rounded-full px-10 h-12 shadow-xl shadow-primary/20">
-                <a href="https://forms.gle/vndeiaLQmg5WpjQCA" target="_blank" rel="noopener noreferrer">Submit Your Paper</a>
+                <a href="https://forms.gle/PmfSttmQ3ZpgcEiZ8" target="_blank" rel="noopener noreferrer">Submit Your Paper</a>
               </Button>
               <Button asChild variant="outline" size="lg" className="w-full sm:w-auto border-slate-200 text-navy font-black text-[10px] uppercase tracking-widest rounded-full px-10 h-12 hover:bg-white hover:border-primary/20 bg-white">
                 <Link to="/cfp">View Call for Papers</Link>
               </Button>
-            </div>
-            <div className="mt-5 flex justify-center relative z-10">
-              <ReviewBadge
-                tone="rose"
-                label="Old Form Link (vndeiaLQ...) — 2027 Brochure has PmfSttmQ3ZpgcEiZ8"
-              />
             </div>
           </div>
         </div>

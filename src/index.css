@@ -173,35 +173,4 @@
       transform: translateX(-100%);
     }
   }
-
-  /* Temporary faculty review highlight pulse/glow (remove after sign-off) */
-  .animate-review-glow {
-    animation: review-glow 2s ease-in-out infinite;
-  }
-
-  @keyframes review-glow {
-    0%,
-    100% {
-      box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.55), 0 0 12px rgba(245, 158, 11, 0.25);
-    }
-
-    50% {
-      box-shadow: 0 0 0 5px rgba(245, 158, 11, 0), 0 0 22px rgba(244, 63, 94, 0.4);
-    }
-  }
-
-  .animate-review-border {
-    animation: review-border 2.4s ease-in-out infinite;
-  }
-
-  @keyframes review-border {
-    0%,
-    100% {
-      box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.65), 0 0 16px rgba(245, 158, 11, 0.2);
-    }
-
-    50% {
-      box-shadow: 0 0 0 3px rgba(244, 63, 94, 0.75), 0 0 26px rgba(244, 63, 94, 0.28);
-    }
-  }
 }
