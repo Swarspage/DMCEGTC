@@ -1,24 +1,35 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
+import { useLenis } from "lenis/react";
 
 const ScrollToTop = () => {
     const { pathname, hash } = useLocation();
+    const lenis = useLenis();
 
     useEffect(() => {
-        // If there is no hash, scroll to top instantly
         if (!hash) {
-            window.scrollTo({ top: 0, behavior: "auto" });
-        } else {
-            // If there is a hash, scroll to the element smoothly
-            // Small timeout to ensure the element is rendered in case of cross-page navigation
-            setTimeout(() => {
-                const element = document.getElementById(hash.substring(1));
-                if (element) {
+            if (lenis) {
+                lenis.scrollTo(0, { immediate: true });
+            } else {
+                window.scrollTo({ top: 0, behavior: "auto" });
+            }
+            return;
+        }
+
+        // Wait a tick so cross-page lazy route content is mounted before scrolling
+        const timer = window.setTimeout(() => {
+            const element = document.getElementById(hash.substring(1));
+            if (element) {
+                if (lenis) {
+                    lenis.scrollTo(element);
+                } else {
                     element.scrollIntoView({ behavior: "smooth" });
                 }
-            }, 0);
-        }
-    }, [pathname, hash]);
+            }
+        }, 50);
+
+        return () => window.clearTimeout(timer);
+    }, [pathname, hash, lenis]);
 
     return null;
 };
