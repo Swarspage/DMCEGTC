@@ -9,18 +9,18 @@ import {
   type LucideIcon,
 } from "lucide-react";
 
-import awardCeremonyImg from "@/assets/gtc-1.jpg";
-import presentationImg from "@/assets/gtc-session.jpg";
-import committeeImg from "@/assets/gtc-com.jpg";
-import networkingImg from "@/assets/gtc-com1.jpg";
-import facultyStageImg from "@/assets/gtc_fac.jpg";
-import facultyGroupImg from "@/assets/gtc-faculty2.jpg";
-import trackDiscussionImg from "@/assets/PHOTO-2026-05-06-09-09-19.jpg";
-import medalCeremonyImg from "@/assets/PHOTO-2026-05-06-09-09-19(3).jpg";
-import valedictoryImg from "@/assets/PHOTO-2026-05-06-09-09-19(5).jpg";
-import chiefGuestMementoImg from "@/assets/PHOTO-2026-05-06-09-09-19(6).jpg";
-import labEvaluationImg from "@/assets/PHOTO-2026-05-06-09-09-19(9).jpg";
-import posterImg2027 from "@/assets/Poster.jpg";
+import awardCeremonyImg from "@/assets/gtc-1.webp";
+import presentationImg from "@/assets/gtc-session.webp";
+import committeeImg from "@/assets/gtc-com.webp";
+import networkingImg from "@/assets/gtc-com1.webp";
+import facultyStageImg from "@/assets/gtc_fac.webp";
+import facultyGroupImg from "@/assets/gtc-faculty2.webp";
+import trackDiscussionImg from "@/assets/PHOTO-2026-05-06-09-09-19.webp";
+import medalCeremonyImg from "@/assets/PHOTO-2026-05-06-09-09-19(3).webp";
+import valedictoryImg from "@/assets/PHOTO-2026-05-06-09-09-19(5).webp";
+import chiefGuestMementoImg from "@/assets/PHOTO-2026-05-06-09-09-19(6).webp";
+import labEvaluationImg from "@/assets/PHOTO-2026-05-06-09-09-19(9).webp";
+import posterImg2027 from "@/assets/Poster.webp";
 
 export type EditionYear = "2027" | "2026";
 

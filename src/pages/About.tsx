@@ -12,7 +12,7 @@ import {
   Network
 } from "lucide-react";
 import { ConferenceTracks } from "@/components/ConferenceTracks";
-import dmceLogo from "@/assets/website-dmce.png";
+import dmceLogo from "@/assets/website-dmce.webp";
 
 const About = () => {
   return (
@@ -218,6 +218,8 @@ const About = () => {
                   <img
                     src={dmceLogo}
                     alt="DMCE Logo"
+                    loading="lazy"
+                    decoding="async"
                     className="h-16 sm:h-20 w-auto relative z-10 drop-shadow-lg transition-transform duration-500 group-hover:scale-110"
                   />
                 </div>

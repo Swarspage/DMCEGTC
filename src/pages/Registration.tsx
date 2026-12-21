@@ -22,7 +22,7 @@ import {
   Wifi,
   Receipt
 } from "lucide-react";
-import QRImage from "@/assets/QR.png";
+import QRImage from "@/assets/QR.webp";
 
 
 const registrationFees = {
@@ -238,6 +238,8 @@ const Registration = () => {
                         <img
                           src={QRImage}
                           alt="Registration QR Code"
+                          loading="lazy"
+                          decoding="async"
                           className="w-full h-full object-contain"
                         />
                       </div>

@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { Mail, Phone, MapPin, Globe, ExternalLink, User } from "lucide-react";
 // import dmceLogo from "@/assets/website-dmce.png";
-import confLogo from "@/assets/conference-logo.jpg";
+import confLogo from "@/assets/conference-logo.webp";
 
 export const Footer = () => {
   return (
@@ -21,6 +21,8 @@ export const Footer = () => {
                 <img
                   src={confLogo}
                   alt="DMCE-GTC 2027"
+                  loading="lazy"
+                  decoding="async"
                   className="h-16 sm:h-20 w-auto max-w-[220px] object-contain bg-white p-2 sm:p-2.5 rounded-2xl relative z-10"
                 />
               </div>

@@ -33,9 +33,8 @@ import {
 import { Dialog, DialogContent, DialogTrigger } from "@/components/ui/dialog";
 import { ConferenceTracks } from "@/components/ConferenceTracks";
 
-import heroBg from "@/assets/image.png";
-import posterImg from "@/assets/Poster.jpg";
-import dmceLogo from "@/assets/website-dmce.png";
+import posterImg from "@/assets/Poster.webp";
+import dmceLogo from "@/assets/website-dmce.webp";
 
 const Index = () => {
   const conferenceDate = new Date("2027-03-18T09:00:00+05:30");
@@ -309,6 +308,8 @@ const Index = () => {
                         <img
                           src={posterImg}
                           alt="Conference Poster"
+                          loading="lazy"
+                          decoding="async"
                           className="w-full h-full object-contain"
                         />
                       </div>
@@ -323,6 +324,7 @@ const Index = () => {
                     <img
                       src={posterImg}
                       alt="Conference Poster"
+                      decoding="async"
                       className="w-full max-h-[70vh] object-contain rounded-xl"
                     />
                   </div>
@@ -593,7 +595,7 @@ const Index = () => {
       <Reveal className="py-12 bg-white border-t border-slate-50">
         <div className="container px-4 text-center">
           <div className="max-w-2xl mx-auto space-y-6">
-            <img src={dmceLogo} alt="DMCE Logo" className="h-16 md:h-16 mx-auto grayscale opacity-40 hover:grayscale-0 hover:opacity-100 transition-all duration-700" />
+            <img src={dmceLogo} alt="DMCE Logo" loading="lazy" decoding="async" className="h-16 md:h-16 mx-auto grayscale opacity-40 hover:grayscale-0 hover:opacity-100 transition-all duration-700" />
             <div className="space-y-1">
               <p className="text-[9px] font-black text-slate-300 uppercase tracking-[0.4em]">Nagar Yuwak Shikshan Sanstha's</p>
               <h3 className="text-base font-black text-navy/30 uppercase tracking-tighter">Datta Meghe College of Engineering, Airoli</h3>

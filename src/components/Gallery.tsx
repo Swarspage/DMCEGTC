@@ -83,6 +83,8 @@ export const Gallery = ({ items, edition }: GalleryProps) => {
                         <img
                           src={item.src}
                           alt={item.title}
+                          loading="lazy"
+                          decoding="async"
                           className={`w-full h-full group-hover:scale-105 transition-transform duration-700 opacity-95 group-hover:opacity-100 ${
                             item.category === "Event"
                               ? "object-contain bg-slate-900"
@@ -131,6 +133,7 @@ export const Gallery = ({ items, edition }: GalleryProps) => {
                         <img
                           src={selectedItem.src}
                           alt={selectedItem.title}
+                          decoding="async"
                           className="w-full h-full object-contain max-h-[50vh] md:max-h-[75vh]"
                         />
                       </div>

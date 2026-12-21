@@ -4,9 +4,9 @@ import { Menu, X, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger, SheetTitle } from "@/components/ui/sheet";
 import { cn } from "@/lib/utils";
-import conferenceLogo from "@/assets/conference-logo.jpg";
-import dmceLogo from "@/assets/website-dmce.png";
-import csiLogo from "@/assets/csi-logo.png";
+import conferenceLogo from "@/assets/conference-logo.webp";
+import dmceLogo from "@/assets/website-dmce.webp";
+import csiLogo from "@/assets/csi-logo.webp";
 
 const navItems = [
   { name: "Home", path: "/" },
@@ -32,7 +32,7 @@ export const Header = () => {
       <div className="container flex h-auto min-h-[80px] items-center justify-center border-b border-border/40 py-4 bg-gradient-to-b from-navy/[0.02] to-transparent">
         <a href="https://dmce.ac.in" target="_blank" rel="noopener noreferrer" className="flex flex-col md:flex-row items-center gap-3 md:gap-8 group transition-all duration-500 hover:scale-[1.01] active:scale-95 text-center md:text-left">
           <div className="relative">
-            <img src={dmceLogo} alt="DMCE Logo" className="h-14 md:h-24 w-auto drop-shadow-xl transition-transform duration-700 group-hover:scale-110" />
+            <img src={dmceLogo} alt="DMCE Logo" decoding="async" className="h-14 md:h-24 w-auto drop-shadow-xl transition-transform duration-700 group-hover:scale-110" />
             <div className="absolute -inset-4 bg-secondary/5 rounded-full blur-2xl opacity-0 group-hover:opacity-100 transition-opacity" />
           </div>
           <div className="flex flex-col items-center md:items-start max-w-2xl">
@@ -48,7 +48,7 @@ export const Header = () => {
         {/* Left side - Conference branding */}
         <Link to="/" className="flex items-center gap-2 group">
           <div className="relative ">
-            <img src={conferenceLogo} alt="DMCE-GTC 2027 Logo" className="h-11 sm:h-14 md:h-16 lg:h-20 w-auto max-w-[190px] sm:max-w-[230px] md:max-w-[260px] object-contain mx-auto" />
+            <img src={conferenceLogo} alt="DMCE-GTC 2027 Logo" decoding="async" className="h-11 sm:h-14 md:h-16 lg:h-20 w-auto max-w-[190px] sm:max-w-[230px] md:max-w-[260px] object-contain mx-auto" />
             {/* <div className="absolute -inset-2 bg-primary/10 rounded-full blur-xl opacity-0 group-hover:opacity-100 transition-opacity" /> */}
           </div>
         </Link>
@@ -81,7 +81,7 @@ export const Header = () => {
         <div className="flex items-center gap-2">
           <a href="https://csidmce.in/" target="_blank" rel="noopener noreferrer">
             <div className="hidden sm:flex items-center  px-4 py-2  hover:bg-muted transition-colors">
-              <img src={csiLogo} alt="CSI" className="h-10 md:h-24 w-auto group-hover:grayscale-0 transition-all opacity-90 shadow-sm" />
+              <img src={csiLogo} alt="CSI" decoding="async" className="h-10 md:h-24 w-auto group-hover:grayscale-0 transition-all opacity-90 shadow-sm" />
 
             </div>
           </a>
@@ -100,7 +100,7 @@ export const Header = () => {
               <SheetTitle className="sr-only">Navigation Menu</SheetTitle>
               <div className="flex flex-col h-full bg-white">
                 <div className="p-6 border-b">
-                  <img src={conferenceLogo} alt="DMCE-GTC 2027 Logo" className="h-12 w-auto max-w-full object-contain mb-4" />
+                  <img src={conferenceLogo} alt="DMCE-GTC 2027 Logo" decoding="async" className="h-12 w-auto max-w-full object-contain mb-4" />
                 </div>
                 <nav className="flex-1 overflow-y-auto p-4">
                   <div className="flex flex-col gap-2">

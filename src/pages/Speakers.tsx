@@ -3,7 +3,7 @@ import { Layout } from "@/components/Layout";
 import { SectionHeader } from "@/components/SectionHeader";
 import { Card, CardContent } from "@/components/ui/card";
 import { User, Mic2, Star, BadgeCheck } from "lucide-react";
-import shansir from "@/assets/Dr. Suresh Shan.jpg";
+import shansir from "@/assets/Dr. Suresh Shan.webp";
 
 const speakers = [
   {
@@ -60,6 +60,8 @@ const Speakers = () => {
                         <img
                           src={speaker.image}
                           alt={speaker.name}
+                          loading="lazy"
+                          decoding="async"
                           className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                         />
                       ) : (

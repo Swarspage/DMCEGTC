@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
-import conferenceLogo from "@/assets/conference-logo.jpg";
-import dmceLogo from "@/assets/website-dmce.png";
-import csiLogo from "@/assets/csi-logo.png";
+import conferenceLogo from "@/assets/conference-logo.webp";
+import dmceLogo from "@/assets/website-dmce.webp";
+import csiLogo from "@/assets/csi-logo.webp";
 import { cn } from "@/lib/utils";
 
 interface LogoIntroProps {
@@ -61,6 +61,7 @@ export const LogoIntro = ({ onComplete }: LogoIntroProps) => {
               <img
                 src={dmceLogo}
                 alt="DMCE Logo"
+                decoding="async"
                 className="w-28 h-28 md:w-40 md:h-40 object-contain relative z-10 drop-shadow-[0_0_15px_rgba(255,255,255,0.1)] transition-transform duration-700 group-hover:scale-105"
               />
             </div>
@@ -95,6 +96,7 @@ export const LogoIntro = ({ onComplete }: LogoIntroProps) => {
                 <img
                   src={conferenceLogo}
                   alt="DMCE-GTC 2027 Logo"
+                  decoding="async"
                   className="w-52 sm:w-64 md:w-72 h-auto object-contain"
                 />
               </div>
@@ -117,7 +119,7 @@ export const LogoIntro = ({ onComplete }: LogoIntroProps) => {
           </p>
           <div className="flex items-center gap-8 md:gap-12 opacity-60 hover:opacity-100 transition-opacity duration-500">
             <div className="flex items-center gap-3">
-              <img src={csiLogo} alt="CSI Logo" className="h-8 md:h-10 w-auto object-contain brightness-4 " />
+              <img src={csiLogo} alt="CSI Logo" decoding="async" className="h-8 md:h-10 w-auto object-contain brightness-4 " />
               <div className="text-left">
                 <p className="text-[10px] md:text-[11px] font-black text-white leading-none">CSI Student Branch</p>
                 <p className="text-[8px] font-bold text-white/40 uppercase tracking-widest mt-0.5">DMCE Chapter</p>
