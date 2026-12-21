@@ -1,4 +1,5 @@
 import { Layout } from "@/components/Layout";
+import { ReviewBadge } from "@/components/ReviewBadge";
 import {
   Calendar,
   Clock,
@@ -68,11 +69,15 @@ const ImportantDates = () => {
 
             {/* Timeline Column */}
             <div className="lg:col-span-12 xl:col-span-7">
-              <div className="mb-10 sm:mb-14">
+              <div className="mb-10 sm:mb-14 space-y-4">
                 <h2 className="text-2xl sm:text-3xl font-black text-navy uppercase tracking-tighter flex items-center gap-4">
                   Conference Timeline
                   <div className="h-1 flex-1 bg-slate-100 rounded-full hidden sm:block" />
                 </h2>
+                <ReviewBadge
+                  tone="rose"
+                  label="Date Conflict: Site says Feb 1 – Apr 29, 2027 vs. 2027 Brochure says Jan 10 – Mar 19, 2027 — Confirm"
+                />
               </div>
 
               <div className="space-y-0 relative">
@@ -131,9 +136,17 @@ const ImportantDates = () => {
                       ].map((text, i) => (
                         <li key={i} className="flex gap-4 group">
                           <div className="mt-1.5 shrink-0 w-1.5 h-1.5 rounded-full bg-primary group-hover:scale-150 transition-transform" />
-                          <p className="text-sm text-slate-600 leading-relaxed font-semibold">
-                            {text}
-                          </p>
+                          <div className="space-y-1.5">
+                            <p className="text-sm text-slate-600 leading-relaxed font-semibold">
+                              {text}
+                            </p>
+                            {text.includes("Web of Science") && (
+                              <ReviewBadge
+                                tone="rose"
+                                label="Conflict: Brochure says Best 25 → IJTE (No Fee)"
+                              />
+                            )}
+                          </div>
                         </li>
                       ))}
                     </ul>

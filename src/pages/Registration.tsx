@@ -3,6 +3,7 @@ import { Layout } from "@/components/Layout";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Reveal } from "@/components/Reveal";
+import { ReviewBadge, ReviewHighlight } from "@/components/ReviewBadge";
 import {
   Table,
   TableBody,
@@ -80,6 +81,12 @@ const Registration = () => {
       <section className="py-12 md:py-16 bg-slate-50 border-b border-slate-100 overflow-hidden">
         <div className="container mx-auto px-4">
           <div className="max-w-5xl mx-auto">
+            <div className="mb-6 flex justify-center">
+              <ReviewBadge
+                tone="rose"
+                label="Mode Conflict: Site says Hybrid (Offline + Online) vs. Brochure says Online Only (Google Meet)"
+              />
+            </div>
             <div className="flex flex-col md:flex-row items-stretch justify-center gap-6 lg:gap-8">
 
               {/* Offline Card */}
@@ -141,12 +148,14 @@ const Registration = () => {
                       title: "Manuscript Submission",
                       desc: "Submit your research via the official Google Form portal. Ensure all author details are accurate.",
                       link: "https://forms.gle/vndeiaLQmg5WpjQCA",
-                      btnText: "Registration Form"
+                      btnText: "Registration Form",
+                      reviewNote: "Old Form Link (vndeiaLQ...) — Brochure has PmfSttmQ3ZpgcEiZ8"
                     },
                     {
                       step: "02",
                       title: "Peer Review & Acceptance",
-                      desc: "Your work will undergo a rigorous review. Final acceptance status will be shared by 9th April 2027."
+                      desc: "Your work will undergo a rigorous review. Final acceptance status will be shared by 9th April 2027.",
+                      reviewNote: "Date Conflict: Brochure says 10th March 2027"
                     },
                     {
                       step: "03",
@@ -165,6 +174,11 @@ const Registration = () => {
                         <span className="text-[9px] sm:text-[10px] font-black uppercase tracking-[0.25em] text-primary mb-1 sm:mb-2 block">{item.step}</span>
                         <h3 className="font-bold text-navy text-base sm:text-xl mb-1 sm:mb-2 leading-snug">{item.title}</h3>
                         <p className="text-xs sm:text-base text-slate-500 font-medium leading-relaxed max-w-2xl">{item.desc}</p>
+                        {item.reviewNote && (
+                          <div className="mt-3">
+                            <ReviewBadge tone="rose" label={item.reviewNote} />
+                          </div>
+                        )}
                         {item.link && (
                           <div className="mt-4 sm:mt-6">
                             <Button asChild className="h-9 sm:h-11 bg-primary hover:bg-navy text-white text-[9px] sm:text-[10px] font-black uppercase tracking-widest rounded-full px-6 sm:px-8 shadow-md">
@@ -188,6 +202,12 @@ const Registration = () => {
                   </h2>
                   <div className="h-0.5 sm:h-1 flex-1 bg-slate-100 rounded-full" />
                 </Reveal>
+                <div>
+                  <ReviewBadge
+                    tone="rose"
+                    label="Fee Conflict: PG ₹4,000/₹3,500 vs. Brochure ₹3,500/₹3,000; Foreign $100/$75 for all categories"
+                  />
+                </div>
 
                 <Reveal className="relative group overflow-hidden sm:overflow-visible">
                   <div className="absolute -inset-1 bg-gradient-to-r from-primary/5 to-secondary/5 rounded-[2.5rem] blur-2xl opacity-50 group-hover:opacity-100 transition duration-1000 hidden sm:block"></div>
@@ -248,6 +268,11 @@ const Registration = () => {
 
                 {/* Registration QR & Link */}
                 <Reveal delay={200}>
+                  <ReviewHighlight
+                    tone="rose"
+                    label="Old 2026 QR & Form Link — Replace with 2027 QR (PmfSttmQ3ZpgcEiZ8)"
+                    className="rounded-[2.5rem] sm:rounded-[3.5rem]"
+                  >
                   <Card className="border-none bg-navy text-white rounded-[2rem] sm:rounded-[3rem] overflow-hidden shadow-2xl shadow-navy/20 text-center p-6 sm:p-10 relative">
                     <div className="absolute top-0 right-0 w-40 h-40 bg-primary/10 rounded-full -mr-20 -mt-20 blur-3xl pointer-events-none" />
                     <h3 className="text-[10px] sm:text-[11px] font-black uppercase tracking-[0.25em] text-white/40 mb-6 sm:mb-10">Official Link / QR</h3>
@@ -266,6 +291,7 @@ const Registration = () => {
                       <a href="https://forms.gle/vndeiaLQmg5WpjQCA" target="_blank" rel="noopener noreferrer">Registration Portal</a>
                     </Button>
                   </Card>
+                  </ReviewHighlight>
                 </Reveal>
 
                 {/* CRITICAL INFO: Bank Details (Passbook Style) */}

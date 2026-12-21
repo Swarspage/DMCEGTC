@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://dmcegtc.csidmce.com/sitemap.xml
+Sitemap: https://dmcegtc.csidmce.in/sitemap.xml

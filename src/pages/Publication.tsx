@@ -3,6 +3,7 @@ import { SectionHeader } from "@/components/SectionHeader";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Reveal } from "@/components/Reveal";
+import { ReviewBadge, ReviewHighlight } from "@/components/ReviewBadge";
 import {
   FileText,
   Award,
@@ -57,9 +58,12 @@ const Publication = () => {
                 </h2>
               </div>
               <p className="text-slate-500 text-sm sm:text-base max-w-md font-medium leading-relaxed">
-                To encourage high-quality research, DMCE-GTC 2027 will recognize exceptional contributions in each conference track.
+                To encourage high-quality research, DMCE-GTC 2027 will recognize exceptional contributions in the Main Track.
               </p>
             </Reveal>
+            <div className="mb-8 flex justify-center md:justify-start">
+              <ReviewBadge label="Updated 3-prize pool (₹4,000 / ₹3,000 / ₹2,000) — Matches 2027 Brochure, Confirm" />
+            </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {[
@@ -212,6 +216,10 @@ const Publication = () => {
                     </div>
 
                     <div className="space-y-6">
+                      <ReviewBadge
+                        tone="rose"
+                        label="Conflict: Site says WoS (Author Pays) vs. Brochure says Best 25 → IJTE (No Fee)"
+                      />
                       <p className="text-slate-600 text-[13px] sm:text-base font-medium leading-relaxed">
                         Selected high-quality papers will be recommended for publication in <span className="text-navy font-bold">Web of Science (WoS) indexed journals</span>. This provides your work with global visibility and academic credibility.
                       </p>
@@ -271,6 +279,11 @@ const Publication = () => {
               </Reveal>
 
               <Reveal className="relative w-full min-w-0" delay={300}>
+                <ReviewHighlight
+                  tone="rose"
+                  label="Verify Archive: Relabeled as 2027 in commit 0aa327a — Confirm if 2026 Proceedings PDF"
+                  className="rounded-[2.5rem] sm:rounded-[3rem]"
+                >
                 <div className="absolute -inset-10 bg-primary/5 rounded-full blur-3xl pointer-events-none" />
                 <Card className="border-none bg-navy rounded-[2rem] sm:rounded-[2.5rem] overflow-hidden shadow-2xl flex flex-col p-6 sm:p-10 text-white mx-0 relative">
                   <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-secondary to-primary/0" />
@@ -283,8 +296,8 @@ const Publication = () => {
                         <h3 className="text-base font-black text-white uppercase tracking-tight">
                           Paper Proceedings
                         </h3>
-                        <p className="text-[9px] font-black text-white/40 uppercase tracking-widest">
-                          GTC 2027 Compilation
+                        <p className="text-[9px] font-black text-white/60 uppercase tracking-widest">
+                          2026 Archive (2027 Coming Soon)
                         </p>
                       </div>
                     </div>
@@ -325,6 +338,7 @@ const Publication = () => {
                     </div>
                   </CardContent>
                 </Card>
+                </ReviewHighlight>
               </Reveal>
             </div>
           </div>
@@ -348,6 +362,12 @@ const Publication = () => {
               <Button asChild variant="outline" size="lg" className="w-full sm:w-auto border-slate-200 text-navy font-black text-[10px] uppercase tracking-widest rounded-full px-10 h-12 hover:bg-white hover:border-primary/20 bg-white">
                 <Link to="/cfp">View Call for Papers</Link>
               </Button>
+            </div>
+            <div className="mt-5 flex justify-center relative z-10">
+              <ReviewBadge
+                tone="rose"
+                label="Old Form Link (vndeiaLQ...) — 2027 Brochure has PmfSttmQ3ZpgcEiZ8"
+              />
             </div>
           </div>
         </div>
