@@ -185,13 +185,13 @@ const Committees = () => {
                   : "grid-cols-1 md:grid-cols-2 lg:grid-cols-3"
                   }`}>
                   {committee.members.map((member, mIndex) => (
-                    <Card key={mIndex} className="group border-slate-100 hover:border-primary/20 transition-all duration-300 shadow-sm hover:shadow-md overflow-hidden bg-slate-50/30">
-                      <CardContent className="p-5 sm:p-6">
-                        <div className="flex items-start gap-4">
+                    <Card key={mIndex} className="group h-full border-slate-100 hover:border-primary/20 transition-all duration-300 shadow-sm hover:shadow-md overflow-hidden bg-slate-50/30">
+                      <CardContent className={`p-5 sm:p-6 h-full flex ${member.role ? "items-start" : "items-center"}`}>
+                        <div className={`flex w-full gap-4 ${member.role ? "items-start" : "items-center"}`}>
                           <div className="w-10 h-10 rounded-xl bg-white border border-slate-100 flex items-center justify-center shrink-0 group-hover:bg-primary/5 group-hover:border-primary/10 transition-colors">
                             <User className="h-5 w-5 text-primary/40 group-hover:text-primary transition-colors" />
                           </div>
-                          <div className="space-y-1">
+                          <div className={member.role ? "space-y-1" : ""}>
                             <h4 className="font-bold text-navy text-sm sm:text-base leading-tight">
                               {member.name}
                             </h4>
