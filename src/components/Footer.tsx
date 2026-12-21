@@ -86,8 +86,9 @@ export const Footer = () => {
                 </div>
                 <div>
                   <p className="text-[10px] text-white/40 uppercase font-black tracking-[0.15em] mb-1.5">Dr. S. A. Mithbavkar</p>
-                  <p className="text-[15px] font-bold text-white/90 group-hover:text-white transition-colors">+91 7715850099</p>
-                  <p className="text-[11px] text-white/50 leading-tight">Assistant Professor, Dept of Comp. Engg.</p>
+                  <a href="tel:+917715850099" className="block text-[15px] font-bold text-white/90 hover:text-[#FFD700] transition-colors">+91 7715850099</a>
+                  <a href="mailto:shraddha.mithbavkar@dmce.ac.in" className="block text-[12px] text-white/70 hover:text-[#FFD700] transition-colors break-all">shraddha.mithbavkar@dmce.ac.in</a>
+                  <p className="text-[11px] text-white/50 leading-tight mt-0.5">Assistant Professor, Dept of Comp. Engg.</p>
                 </div>
               </li>
               <li className="flex items-start gap-5 group">
@@ -96,8 +97,9 @@ export const Footer = () => {
                 </div>
                 <div>
                   <p className="text-[10px] text-white/40 uppercase font-black tracking-[0.15em] mb-1.5">Dr. J. R. Nandwalkar</p>
-                  <p className="text-[15px] font-bold text-white/90 group-hover:text-white transition-colors">+91 9833373994</p>
-                  <p className="text-[11px] text-white/50 leading-tight">Assistant Professor, Dept of Comp. Engg.</p>
+                  <a href="tel:+919833373994" className="block text-[15px] font-bold text-white/90 hover:text-[#FFD700] transition-colors">+91 9833373994</a>
+                  <a href="mailto:jayant.nandwalkar@dmce.ac.in" className="block text-[12px] text-white/70 hover:text-[#FFD700] transition-colors break-all">jayant.nandwalkar@dmce.ac.in</a>
+                  <p className="text-[11px] text-white/50 leading-tight mt-0.5">Assistant Professor, Dept of Comp. Engg.</p>
                 </div>
               </li>
               <li className="flex items-start gap-5 group">

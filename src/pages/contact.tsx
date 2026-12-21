@@ -78,21 +78,43 @@ const Contact = () => {
                                 <div>
                                     <h2 className="text-2xl font-bold text-navy mb-6 flex items-center gap-3">
                                         <span className="h-8 w-1 bg-primary rounded-full" />
-                                        Student Representatives
+                                        CSI Student Council
                                     </h2>
                                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                                         <ContactCard
-                                            name="Aditya Jambhale"
+                                            name="Aditya Acharya"
                                             role="Student Representative"
-                                            phone="+91 8108765751"
+                                            phone="+91 9702396190"
                                             icon={User}
                                         />
                                         <ContactCard
-                                            name="Rupesh Yadav"
+                                            name="Piyush Bhojane"
                                             role="Student Representative"
-                                            phone="+91 7498 467 001"
+                                            phone="+91 7208668343"
                                             icon={User}
                                         />
+                                    </div>
+                                    <div className="mt-5 bg-white/80 backdrop-blur-sm p-5 rounded-2xl border border-slate-100 shadow-sm">
+                                        <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 mb-3">
+                                            Student Council Members
+                                        </p>
+                                        <div className="flex flex-wrap gap-2">
+                                            {[
+                                                "Atharv Kotwal",
+                                                "Amit Garje",
+                                                "Vaibhav Sargar",
+                                                "Sahil Nigade",
+                                                "Nikhil Palvi",
+                                                "Meera Chothe",
+                                            ].map((member) => (
+                                                <span
+                                                    key={member}
+                                                    className="px-3 py-1.5 bg-slate-50 border border-slate-200 rounded-lg text-xs font-semibold text-navy"
+                                                >
+                                                    {member}
+                                                </span>
+                                            ))}
+                                        </div>
                                     </div>
                                 </div>
                             </Reveal>
